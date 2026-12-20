@@ -1,0 +1,180 @@
+{
+  "topic": "fitness",
+  "cards": [
+    {
+      "q": "What is the primary causal physiological driver of skeletal muscle hypertrophy during resistance training?",
+      "a": "Mechanical tension generated across individual muscle fibers during high-effort contractions.",
+      "why": "Costamere mechanosensors translate high active and passive fiber tension into FAK and mTORC1 signaling, whereas muscle soreness is merely a secondary correlate of novel damage."
+    },
+    {
+      "q": "How do bodyweight calisthenics athletes achieve progressive overload without adding external iron plates?",
+      "a": "By altering moment-arm leverage torque, shifting toward unilateral limbs, expanding full range of motion, or slowing eccentric tempos.",
+      "why": "Because joint torque equals perpendicular lever arm times force, leaning forward or balancing on one limb substantially amplifies muscle demand at constant body mass."
+    },
+    {
+      "q": "According to Henneman's size principle, why can 25-rep bodyweight sets build roughly as much muscle as 8-rep sets?",
+      "a": "As cumulative fatigue mounts near failure, the nervous system recruits the same high-threshold fast-twitch motor units across the final hard repetitions.",
+      "why": "Meta-analyses show hypertrophy converges closely across 5 to 30 repetitions per set whenever effort approaches technical failure and activates growth-prone fibers."
+    },
+    {
+      "q": "What weekly hard-set volume range captures most hypertrophy gains for trained adults according to current meta-analyses?",
+      "a": "Roughly 10 to 20 challenging working sets per muscle group per week.",
+      "why": "Spreading that volume across two or three weekly sessions avoids diminishing per-session returns that appear above roughly 6 to 8 hard sets per muscle."
+    },
+    {
+      "q": "Why should compound calisthenics sets typically rest 2 to 3 minutes, and how do antagonist supersets solve the time cost?",
+      "a": "ATP-PCr stores need 2 to 3 minutes to recover most peak force; pairing opposing movements (push with row) lets one group rest while the other works.",
+      "why": "Alternating non-competing muscles maintains high-tension volume load per set while cutting total workout duration nearly in half."
+    },
+    {
+      "q": "Why are calisthenics athletes prone to elbow and biceps tendinopathies during sudden jumps into planche or one-arm pull-up work?",
+      "a": "Type I collagen inside hypovascular tendons remodels over months, lagging sharply behind neural and muscular strength gains that arrive in weeks.",
+      "why": "Allowing 6 to 12 weeks at each straight-arm leverage tier lets tendon stiffness catch up before peak insertion torque exceeds tissue tolerance."
+    },
+    {
+      "q": "How do pronated pull-ups and supinated chin-ups differ in electromyography (EMG) recruitment?",
+      "a": "Latissimus dorsi activation is nearly identical between grips; chin-ups emphasize the biceps brachii while pull-ups shift more load to the brachioradialis.",
+      "why": "Because shoulder extension drives both patterns similarly, grip variation primarily rearranges elbow-flexor leverage rather than isolating the lats differently."
+    },
+    {
+      "q": "Why do slow 5-second eccentric negatives generally outperform thick elastic bands for unlocking a first strict pull-up?",
+      "a": "Bands assist maximally at the bottom dead hang and least at the top sticking point, whereas controlled negatives overload the exact mid-to-top range where novices stall.",
+      "why": "Higher eccentric force capacity also allows complete top-to-bottom muscular tension and neural patterning without relying on Hookean spring bounce."
+    },
+    {
+      "q": "Which scapular stabilizer is uniquely recruited by finishing a push-up with full scapular protraction ('push-up plus')?",
+      "a": "The serratus anterior.",
+      "why": "Closed-chain protraction glides the shoulder blades cleanly around the ribcage, building upward-rotation stability that supports healthy overhead pressing."
+    },
+    {
+      "q": "During a stacked freestanding handstand, how do wrist corrections stop an over-balance toward the back versus falling back toward the feet?",
+      "a": "Press fingertips forcefully into the floor to stop an over-balance; ease finger pressure and shift weight into the palm heel to arrest an under-balance.",
+      "why": "Treating the rigid body as an inverted pendulum concentrates fine balance torque at the wrists instead of breaking hips or arching the lumbar spine."
+    },
+    {
+      "q": "Why do the quadriceps and hip flexors frequently cramp intensely during early floor L-sit attempts?",
+      "a": "Active insufficiency—both rectus femoris and iliopsoas contract at maximally shortened lengths across simultaneous hip flexion and knee extension.",
+      "why": "Operating far down the left slope of the length-tension curve reduces actin-myosin overlap and triggers protective cramping until active compression adapts."
+    },
+    {
+      "q": "What is typically the primary mobility bottleneck preventing a flat-footed single-leg pistol squat?",
+      "a": "Closed-chain ankle dorsiflexion (roughly 35 to 40 degrees of knee-over-toe travel).",
+      "why": "Insufficient talocrural dorsiflexion blocks forward shin translation, pushing the center of mass behind the mid-foot base unless offset by heel elevation or a counterweight."
+    },
+    {
+      "q": "Why do deep squats and lunges alone fail to stimulate the hamstrings thoroughly?",
+      "a": "Because the biarticular hamstrings lengthen across the flexing hip at roughly the same rate they shorten across the flexing knee.",
+      "why": "Minimal net sarcomere length change prevents strong passive tension or high-threshold recruitment across the posterior thigh during knee-dominant lifts."
+    },
+    {
+      "q": "By roughly what percentage do programs featuring Nordic hamstring curls reduce hamstring strain injuries in meta-analyses?",
+      "a": "Approximately 51 percent.",
+      "why": "Eccentric knee-flexion overload with locked hips lengthens and strengthens the biceps femoris long head directly against high-speed tearing forces."
+    },
+    {
+      "q": "Why do gymnastic rings feel kinder on medial elbows during pull-ups yet markedly harder during dips?",
+      "a": "Free rotation lets forearms track naturally during pull-ups, while three-dimensional instability forces intense rotator-cuff co-contraction during dips.",
+      "why": "Unconstrained radioulnar motion relieves fixed-bar joint torque when pulling, whereas top-support balance magnifies muscular stabilization demand when pushing."
+    },
+    {
+      "q": "According to the Morton et al. (2018) meta-analysis, at what daily protein intake do average fat-free mass gains plateau?",
+      "a": "Around 1.6 grams per kilogram of body weight per day (with an upper 95 percent confidence interval near 2.2 g/kg/day).",
+      "why": "Consuming 1.6 to 2.2 g/kg/day comfortably saturates myofibrillar synthesis for healthy lifters without wasting calories or budget on excess powders."
+    },
+    {
+      "q": "Which essential amino acid directly activates mTORC1 via Sestrin2 displacement, and roughly how much triggers the signal per meal?",
+      "a": "Leucine, typically around 2.5 to 3 grams per feeding.",
+      "why": "Reaching the leucine threshold—found in roughly 25 to 35 grams of complete protein—reliably flips the intracellular anabolic switch."
+    },
+    {
+      "q": "What does controlled evidence conclude about the strict 30-minute post-workout 'anabolic window' for protein?",
+      "a": "Total daily protein intake dominates hypertrophy outcomes; strict immediate post-lift timing matters meaningfully only if you trained completely fasted.",
+      "why": "Amino acids from a regular pre-workout meal remain elevated in circulation for hours afterward, erasing urgency around chugging shakes in the locker room."
+    },
+    {
+      "q": "What daily dose of creatine monohydrate saturates muscle stores without loading, and what secondary benefit helps tired clinicians?",
+      "a": "3 to 5 grams daily (saturating stores in 3 to 4 weeks), offering modest working-memory and cognitive protection during sleep deprivation.",
+      "why": "Creatine expands phosphocreatine ATP buffering in both skeletal muscle and brain tissue while occasionally nudging serum creatinine upward benignly."
+    },
+    {
+      "q": "What weekly rate of body-weight loss best preserves lean muscle mass during a fat-loss phase for resistance-trained adults?",
+      "a": "Roughly 0.5 to 0.7 percent of body weight per week.",
+      "why": "Pairing a moderate deficit with high protein and continued heavy training strips adipose mass while avoiding steep muscle loss and NEAT depression."
+    },
+    {
+      "q": "By approximately what percentage did one night of total sleep deprivation lower post-prandial myofibrillar protein synthesis in Lamon et al. (2021)?",
+      "a": "About 18 percent.",
+      "why": "Acute sleep loss shifts endocrine balance toward higher cortisol and lower testosterone, directly dampening skeletal muscle protein accretion."
+    },
+    {
+      "q": "How does RIR (Repetitions in Reserve) autoregulation protect training quality after a 24-hour hospital call?",
+      "a": "Stopping sets at a firm 2 RIR automatically scales repetitions and difficulty downward to match acute central nervous system fatigue.",
+      "why": "Anchoring effort to perceived proximity to failure captures productive stimulus without forcing hazardous form breakdown under post-call exhaustion."
+    },
+    {
+      "q": "What is the most effective way to structure a 1-week deload to shed fatigue without losing strength or skill?",
+      "a": "Cut weekly hard-set volume by 40 to 50 percent and stay near 3 to 4 RIR while preserving movement specificity and exercise difficulty.",
+      "why": "Maintaining crisp neuromuscular intensity over fewer sets lets tendons and central drive recover swiftly without provoking detraining."
+    },
+    {
+      "q": "How does cold-water immersion immediately after resistance training affect long-term muscle hypertrophy?",
+      "a": "It blunts hypertrophy by dampening post-exercise blood flow, satellite cell proliferation, and ribosomal biogenesis.",
+      "why": "Although ice baths reduce soreness for quick athletic turnarounds, suppressing acute remodeling pathways undermines structural muscle growth."
+    },
+    {
+      "q": "Through what mechanism did chronic high-dose ibuprofen (1200 mg/day) blunt hypertrophy in young adults in Lilja et al. (2018)?",
+      "a": "By inhibiting COX-mediated prostaglandin synthesis (PGE2 and PGF2alpha) required for macrophage recruitment and satellite cell remodeling.",
+      "why": "Routine high-dose NSAID blocking interferes with adaptive inflammation, distinguishing unnecessary prophylactic dosing from occasional clinical analgesia."
+    },
+    {
+      "q": "Why does sweating provide little cooling when ambient heat is 35 degrees Celsius and relative humidity exceeds 80 percent?",
+      "a": "High ambient water-vapor pressure blocks evaporation; sweat that drips off skin removes zero latent heat of vaporization.",
+      "why": "Because air temperature already matches skin temperature, radiation and convection fail, making unimpeded evaporation the sole viable cooling sink."
+    },
+    {
+      "q": "What two hallmark cardiovascular and renal adaptations occur across 10 to 14 days of structured heat acclimation?",
+      "a": "Plasma volume expands roughly 10 to 15 percent and sweat becomes markedly more dilute (lower sodium concentration) via aldosterone.",
+      "why": "Expanded blood volume blunts cardiovascular drift at fixed workloads while conserving systemic sodium during heavy tropical sweating."
+    },
+    {
+      "q": "Why is replacing heavy tropical sweat losses with massive volumes of plain water risky, and what electrolyte tweak helps?",
+      "a": "Plain water dilutes serum sodium and risks exercise-associated hyponatremia; adding ~500 to 700 mg Na+ per liter with small glucose speeds intestinal absorption.",
+      "why": "Small glucose doses activate intestinal SGLT1 sodium-glucose cotransport, accelerating water uptake while maintaining extracellular osmolality."
+    },
+    {
+      "q": "What low-cost physics intervention most rapidly restores sweat evaporation during indoor workouts in humid monsoon heat?",
+      "a": "Running a high-velocity floor fan directly across the skin (optionally paired with cool-water forearm/palm immersion between sets).",
+      "why": "Forced airflow strips away the stagnant moisture-saturated boundary layer hugging skin while palm immersion drains core heat via glabrous arteriovenous anastomoses."
+    },
+    {
+      "q": "How does supervised resistance training through full range of motion compare with static stretching for flexibility gains?",
+      "a": "It produces comparable gains in joint range of motion while simultaneously building active neuromuscular strength at end range.",
+      "why": "Loaded lengthened-position exercises stimulate longitudinal fiber adaptation directly, eliminating the need to treat strength and mobility as separate worlds."
+    },
+    {
+      "q": "At what hold duration per muscle group does pre-workout static stretching begin acutely trimming peak strength and power?",
+      "a": "Beyond roughly 60 seconds per muscle group (dropping peak output about 3 to 5 percent).",
+      "why": "Shorter holds under 30 seconds embedded inside a dynamic warm-up avoid transient reductions in musculotendinous stiffness and neural drive."
+    },
+    {
+      "q": "What mortality link did the PURE study (Lancet, 2015) find for each 5-kilogram drop in baseline handgrip strength?",
+      "a": "Roughly 16 percent higher all-cause mortality and 17 percent higher cardiovascular mortality.",
+      "why": "Grip dynamometry acts as a robust, inexpensive surrogate marker for whole-body muscle reserve, neuromuscular integrity, and biological aging."
+    },
+    {
+      "q": "How can athletes combine aerobic cardio and strength training while minimizing any 'interference effect'?",
+      "a": "Separate endurance and lifting sessions by at least 3 to 6 hours and favor low-impact modalities over high-volume running.",
+      "why": "Meta-analyses show true interference targets mainly explosive power from accumulated lower-body fatigue rather than overall hypertrophy."
+    },
+    {
+      "q": "Why does a 20- to 30-minute moderate-to-vigorous workout transiently improve executive function and focus in ADHD minds?",
+      "a": "It acutely elevates synaptic dopamine, norepinephrine, and BDNF across prefrontal-striatal circuits for roughly 1 to 2 hours.",
+      "why": "Timing brisk exercise before demanding study or charting blocks turns endogenous catecholamine release directly into sharper inhibitory control."
+    },
+    {
+      "q": "How does a 1-set 'minimum viable workout' floor prevent long training layoffs for busy clinicians with ADHD?",
+      "a": "It slashes initiation friction on exhausted days and breaks all-or-nothing perfectionism before a skipped session spirals into weeks off.",
+      "why": "Keeping visible doorway hardware and low entry barriers sustains automated habit cues across unpredictable shift schedules."
+    }
+  ]
+}

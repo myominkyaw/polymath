@@ -1,0 +1,454 @@
+{
+  "families": [
+    {
+      "name": "Citrus",
+      "desc": "Cold-pressed peel oils and citrus-tree distillates dominated by monoterpenes such as (+)-limonene, pinenes, and linalyl acetate. High vapor pressure gives crisp, effervescent top-note lift that flashes off skin within 15 to 45 minutes unless anchored by heavier musks or woods."
+    },
+    {
+      "name": "Aromatic Fougère",
+      "desc": "Herbaceous lavender, sage, rosemary, and mint built over a coumarin (tonka) and oakmoss base, inaugurated by Houbigant Fougère Royale in 1882. Clean, brisk, and structurally dry rather than sweet, forming the historical backbone of classic barbershop and masculine perfumery."
+    },
+    {
+      "name": "Green & Aquatic",
+      "desc": "Crushed-leaf aldehydes, cis-3-hexenol, galbanum pyrazines, tea infusions, and marine benzodioxepinones. Spans sharp snapped-stem bitterness and rain-wetted monsoon soil (geosmin) through ozonic, salt-spray freshness."
+    },
+    {
+      "name": "Floral",
+      "desc": "Non-indolic single-flower soliflores and multi-petal bouquets centered on rose, iris, violet, geranium, and neroli. Ranges from airy, dewy transparency driven by hedione to dry, papery orris-root ionones and sparkling aldehydic florals."
+    },
+    {
+      "name": "White Floral",
+      "desc": "Opulent tropical blossoms—jasmine, tuberose, ylang-ylang, and frangipani—rich in benzyl acetate, methyl anthranilate, linalool, and trace indole. Radiates creamy lactonic warmth paired with narcotic, nocturnal diffusion in humid air."
+    },
+    {
+      "name": "Fruity",
+      "desc": "Orchard, berry, and stone-fruit accords constructed through gamma- and delta-lactones, rose ketones (damascones), esters, and sulfur-trace blackcurrant buds because non-citrus fleshy fruits rarely yield usable essential oils by distillation."
+    },
+    {
+      "name": "Spicy",
+      "desc": "Botanical seeds, barks, rhizomes, and stigmas divided into 'cool' terpenic spices (cardamom, pink pepper, coriander, ginger) that lift top-to-heart transitions and 'hot' phenolic spices (clove, cinnamon, nutmeg, saffron) with slow-evaporating tenacity."
+    },
+    {
+      "name": "Woody",
+      "desc": "Sesquiterpene alcohols, ketones, and modern synthetic timber molecules derived from heartwoods, roots, and barks. Provides the structural drydown of contemporary fragrance, spanning bone-dry pencil-shaving cedar and earthy vetiver to creamy sandalwood and resinous Southeast Asian oud."
+    },
+    {
+      "name": "Chypre",
+      "desc": "Architectural triad of bright bergamot top, resinous cistus labdanum heart, and bitter oakmoss-patchouli base codified by François Coty's Chypre in 1917. Prized for mossy, earthy chiaroscuro and austere low-sweetness elegance."
+    },
+    {
+      "name": "Amber & Resinous",
+      "desc": "Pathological or protective tree exudates—labdanum, benzoin, frankincense, myrrh, elemi—blended with vanillin and ambergris derivatives. Low-volatility balsamic molecules act as natural fixatives that depress evaporation rates of lighter notes."
+    },
+    {
+      "name": "Gourmand",
+      "desc": "Edible-adjacent accords built around vanillin, ethyl maltol, roasted pyrazines (coffee, cacao), and coumarin, launched as a modern genre by Thierry Mugler Angel in 1992. Balances Maillard-reaction bitterness against high-tenacity sweetness."
+    },
+    {
+      "name": "Leather & Musk",
+      "desc": "Pyrogenic birch-tar phenols, isobutyl quinolines, cured tobacco leaves, and macrocyclic or alicyclic skin musks (~240–270 Da). Bridges smoky animalic tension with clean, second-skin laundry and cashmere drydowns."
+    }
+  ],
+  "notes": [
+    {
+      "name": "Bergamot",
+      "family": "Citrus",
+      "desc": "Cold-pressed rind of Citrus bergamia; rich in linalyl acetate and linalool alongside limonene, giving a floral, Earl-Grey dryness distinct from sweet oranges. Modern perfumery uses furocoumarin-free (FCF) rectified oil stripped of phototoxic bergapten."
+    },
+    {
+      "name": "Lemon",
+      "family": "Citrus",
+      "desc": "Zesty, high-impact peel oil driven by (+)-limonene and citral (geranial + neral), which lends its sharp lemon-drop bite. Oxidizes rapidly under heat and UV unless stabilized with antioxidants."
+    },
+    {
+      "name": "Grapefruit",
+      "family": "Citrus",
+      "desc": "Bitter, sparkling citrus oil whose unmistakable pithy snap comes from trace nootkatone (a sesquiterpene ketone) and ultra-potent sulfur thiols such as grapefruit mercaptan detectable at parts-per-trillion."
+    },
+    {
+      "name": "Mandarin",
+      "family": "Citrus",
+      "desc": "Juicy, honeyed peel oil distinguished from sweet orange by trace methyl N-methylanthranilate and thymol, giving green, red, or yellow mandarin oils a gentle neroli-like glow."
+    },
+    {
+      "name": "Lime",
+      "family": "Citrus",
+      "desc": "Expressed lime oil smells fresh and zesty like freshly grated peel, whereas steam-distilled West Indian lime develops terpineol and cineole via acid-catalyzed rearrangement, yielding the classic terpenic 'cola-ice' scent."
+    },
+    {
+      "name": "Yuzu",
+      "family": "Citrus",
+      "desc": "East Asian Citrus junos rind combining grapefruit bitterness, mandarin sweetness, and evergreen cypress nuances via yuzunone and octanal; markedly more tenacious than standard lemon."
+    },
+    {
+      "name": "Petitgrain",
+      "family": "Citrus",
+      "desc": "Steam-distilled leaves and green twigs of the bitter orange tree (Citrus aurantium); shares linalyl acetate with bergamot and neroli but adds crisp, woody, snapped-twig bitterness."
+    },
+    {
+      "name": "Lavender",
+      "family": "Aromatic Fougère",
+      "desc": "Steam-distilled flowering tops of Lavandula angustifolia; balanced linalyl acetate and linalool over camphoraceous 1,8-cineole and coumarin precursors, bridging clean herbal top notes into warm fougère hearts."
+    },
+    {
+      "name": "Clary Sage",
+      "family": "Aromatic Fougère",
+      "desc": "Herbaceous, slightly sweaty tea-and-hay oil from Salvia sclarea; its natural diterpene alcohol sclareol serves as the primary industrial feedstock for synthesizing Ambroxan."
+    },
+    {
+      "name": "Rosemary",
+      "family": "Aromatic Fougère",
+      "desc": "Brisk, camphoraceous Mediterranean shrub oil rich in 1,8-cineole, alpha-pinene, and bornyl acetate; triggers mild cooling trigeminal (CN V) stimulation alongside olfactory lift in traditional colognes."
+    },
+    {
+      "name": "Mint",
+      "family": "Aromatic Fougère",
+      "desc": "Peppermint ((-)-menthol activating TRPM8 cold receptors) or spearmint ((R)-(-)-carvone, sweet and herbaceous without harsh freeze); adds luminous green lift to modern fougères and geranium accords."
+    },
+    {
+      "name": "Juniper Berry",
+      "family": "Aromatic Fougère",
+      "desc": "Crushed cones of Juniperus communis rich in alpha-pinene and myrcene; delivers the dry, resinous, chilled-gin brightness that cuts through dense woody or leather compositions."
+    },
+    {
+      "name": "Coumarin",
+      "family": "Aromatic Fougère",
+      "desc": "[Aroma molecule] Benzopyrone lactone first synthesized by William Henry Perkin in 1868 and abundant in tonka bean; smells of freshly mown sweet hay, toasted almonds, and dry vanilla powder."
+    },
+    {
+      "name": "Galbanum",
+      "family": "Green & Aquatic",
+      "desc": "Gum resin from Iranian Ferula species; trace 2-isobutyl-3-methoxypyrazine and undecatrienes produce a razor-sharp, sap-filled crushed-green-stem opening epitomized by Vent Vert and Chanel No. 19."
+    },
+    {
+      "name": "Violet Leaf",
+      "family": "Green & Aquatic",
+      "desc": "Solvent-extracted absolute of Viola odorata foliage (distinct from powdery violet flower ionones); nonadienal gives an aquatic, cucumber-rind, metallic-green leafiness central to Fahrenheit."
+    },
+    {
+      "name": "Tea",
+      "family": "Green & Aquatic",
+      "desc": "Green, oolong, or black Camellia sinensis accords reconstructed with linalool, beta-ionone, jasmine lactone, and smoky guaiacol; dry, astringent, and exceptionally wearable in humid tropical heat."
+    },
+    {
+      "name": "Matcha",
+      "family": "Green & Aquatic",
+      "desc": "Shade-grown powdered green tea accord combining grassy cis-3-hexenol, marine dimethyl sulfide traces, coumarin, and creamy white-chocolate orris facets."
+    },
+    {
+      "name": "Pandan",
+      "family": "Green & Aquatic",
+      "desc": "Southeast Asian Pandanus amaryllifolius leaf whose nutty, steamed-jasmine-rice and green-vanilla aroma derives primarily from 2-acetyl-1-pyrroline, paired in perfumery with coconut lactones and vetiver."
+    },
+    {
+      "name": "Lemongrass",
+      "family": "Green & Aquatic",
+      "desc": "Tropical Cymbopogon citratus stalks packed with 70–85% citral plus myrcene and geraniol; sharper, greener, and more herbal-gingery than lemon peel, widely grown across Myanmar and mainland Southeast Asia."
+    },
+    {
+      "name": "Calone",
+      "family": "Green & Aquatic",
+      "desc": "[Aroma molecule] Methylbenzodioxepinone synthesized at Pfizer in 1966; imparts ozonic sea-breeze, oyster-shell, and crisp melon-rind freshness at sub-1% doses, defining 1990s marine fragrances."
+    },
+    {
+      "name": "Geosmin",
+      "family": "Green & Aquatic",
+      "desc": "[Aroma molecule] Bicyclic alcohol produced by soil Streptomyces actinobacteria and released when monsoon rain strikes dry earth (petrichor); humans detect it at ~5 parts per trillion."
+    },
+    {
+      "name": "Rose",
+      "family": "Floral",
+      "desc": "Rosa damascena and Rosa centifolia oils/absolutes built on citronellol, geraniol, nerol, and phenylethyl alcohol, supercharged by trace beta-damascenone and rose oxide that give honeyed, spicy, lemony realism."
+    },
+    {
+      "name": "Iris",
+      "family": "Floral",
+      "desc": "Distilled not from petals but from Iris pallida rhizomes aged 3–6 years while oxidative degradation converts iripallidal into irones; silvery, cool, carrot-earthy, suede-powdery, and among perfumery's costliest naturals."
+    },
+    {
+      "name": "Neroli",
+      "family": "Floral",
+      "desc": "Steam-distilled bitter orange blossoms; heat and water strip water-soluble nitrogenous heaviness, leaving a crisp, sparkling, green-citrus floral rich in linalool and limonene."
+    },
+    {
+      "name": "Orange Blossom",
+      "family": "Floral",
+      "desc": "Solvent-extracted absolute from the exact same Citrus aurantium flowers as neroli, retaining methyl anthranilate and indole to smell far richer, honeyed, waxier, and grape-warm."
+    },
+    {
+      "name": "Geranium",
+      "family": "Floral",
+      "desc": "Steam-distilled Pelargonium graveolens leaves sharing citronellol, geraniol, and rose oxide with true rose, plus menthone for a crisp, minty-green metallic snap ubiquitous in masculine florals and fougères."
+    },
+    {
+      "name": "Champaca",
+      "family": "Floral",
+      "desc": "Golden blossoms of Magnolia champaca native to Myanmar and South/Southeast Asia; absolute exudes warm apricot-tea, spiced suede, ylang, and honeyed incense richness."
+    },
+    {
+      "name": "Osmanthus",
+      "family": "Floral",
+      "desc": "East Asian Osmanthus fragrans flowers rich in beta-ionone and gamma-decalactone, uniting sun-dried apricot skin with soft chamois leather and black tea."
+    },
+    {
+      "name": "Hedione",
+      "family": "Floral",
+      "desc": "[Aroma molecule] Methyl dihydrojasmonate isolated from jasmine at Firmenich in 1962; smells faintly of translucent dewy magnolia-citrus alone yet expands radiance and airiness across almost all modern perfumes."
+    },
+    {
+      "name": "Aldehydes",
+      "family": "Floral",
+      "desc": "[Aroma molecule] Aliphatic C8–C12 carbon chains (octanal, decanal, undecylenal, 2-methylundecanal) imparting effervescent, waxy-citrus, freshly ironed linen, and candle-snuff lift made famous by Chanel No. 5 (1921)."
+    },
+    {
+      "name": "Jasmine Sambac",
+      "family": "White Floral",
+      "desc": "Myanmar's beloved Sabai (Jasminum sambac); night-harvested buds yield an absolute higher in linalool, cis-3-hexenyl benzoate, and methyl anthranilate than French jasmine—dewy, green-banana, orange-blossom bright, and less fecal."
+    },
+    {
+      "name": "Jasmine Grandiflorum",
+      "family": "White Floral",
+      "desc": "Dawn-picked Jasminum grandiflorum from Grasse, Egypt, or India; rich in benzyl acetate, cis-jasmone, and 2–3% indole, yielding a plush, warm, animalic-fruity narcotic floral."
+    },
+    {
+      "name": "Tuberose",
+      "family": "White Floral",
+      "desc": "Agave amica (Polianthes tuberosa) absolute—one of perfumery's highest-projection naturals—combining creamy coconut-peach lactones with wintergreen-camphoraceous methyl salicylate and heady indole."
+    },
+    {
+      "name": "Ylang-Ylang",
+      "family": "White Floral",
+      "desc": "Cananga odorata blossoms native to maritime Southeast Asia, fractionally distilled into Extra, I, II, and III cuts; combines custard-banana benzyl acetate, spicy p-cresyl methyl ether, and solar floralcy."
+    },
+    {
+      "name": "Frangipani",
+      "family": "White Floral",
+      "desc": "Tropical temple tree Plumeria spp. (Tayoke Saga in Myanmar); reconstructed via headspace analysis using linalool, benzyl salicylate, phenylacetaldehyde, and coconut lactones for creamy, solar-citrus petal softness."
+    },
+    {
+      "name": "Fig",
+      "family": "Fruity",
+      "desc": "Built not from fruit extract alone but as a full-tree accord combining galbanum/stemone greenness, milky fig-sap gamma-octalactone (coconut-adjacent), and dry cedarwood."
+    },
+    {
+      "name": "Blackcurrant",
+      "family": "Fruity",
+      "desc": "Solvent-extracted Ribes nigrum leaf buds (cassis bourgeons); trace catty sulfur thiols (4-methoxy-2-methyl-2-butanethiol) create tart, verdant berry tang when dosed carefully alongside rose or citrus."
+    },
+    {
+      "name": "Peach",
+      "family": "Fruity",
+      "desc": "Velvety lactonic stone-fruit facet historically unlocked by Aldehyde C-14 (technically gamma-undecalactone), famously giving Guerlain Mitsouko (1919) plush skin-like warmth against bitter oakmoss."
+    },
+    {
+      "name": "Plum",
+      "family": "Fruity",
+      "desc": "Dark, stewed damson-plum accord shaped by damascones, benzaldehyde, cinnamon trace, and lactones; bridges jammy rose hearts into boozy amber, suede, and woody chypres."
+    },
+    {
+      "name": "Pear",
+      "family": "Fruity",
+      "desc": "Crisp, watery orchard note created via hexyl acetate and pear esters (ethyl (2E,4Z)-decadienoate), delivering clean, sparkling top-to-heart juiciness without sticky syrupiness."
+    },
+    {
+      "name": "Cardamom",
+      "family": "Spicy",
+      "desc": "Steam-distilled Elettaria cardamomum seeds dominated by 1,8-cineole and alpha-terpinyl acetate; uniquely cool, eucalyptus-citrus, and resinous-sweet, pairing seamlessly with sandalwood, coffee, and rose."
+    },
+    {
+      "name": "Black Pepper",
+      "family": "Spicy",
+      "desc": "Volatile oil of Piper nigrum peppercorns containing beta-caryophyllene, limonene, and pinenes (lacking non-volatile pungent piperine, so it smells crisp, dry-woody, and sparkling without making the nose sneeze)."
+    },
+    {
+      "name": "Pink Pepper",
+      "family": "Spicy",
+      "desc": "Berries of Schinus molle/terebinthifolia (botanically cashew family, not true Piper); supercritical CO2 extracts deliver rosy, juniper-bright, phellandrene-rich sparkle bridging citrus tops to woody hearts."
+    },
+    {
+      "name": "Cinnamon",
+      "family": "Spicy",
+      "desc": "Cinnamomum verum bark oil driven by (E)-cinnamaldehyde (warm, sweet-hot spice) versus leaf oil dominated by clove-like eugenol; strictly IFRA-restricted due to dermal sensitization potency."
+    },
+    {
+      "name": "Clove",
+      "family": "Spicy",
+      "desc": "Syzygium aromaticum bud oil containing 75–85% eugenol; imparts carnation-like spicy warmth (shared with benzyl/eugenol-rich florals) and mild dental-analgesic warmth in classic ambers."
+    },
+    {
+      "name": "Nutmeg",
+      "family": "Spicy",
+      "desc": "Myristica fragrans seed oil blending dry piney sabinene/pinenes with warm aromatic ethers (myristicin, elemicin), adding dusty, nutty wood-spice drydowns without overt culinary sweetness."
+    },
+    {
+      "name": "Saffron",
+      "family": "Spicy",
+      "desc": "Crocus sativus stigma profile reconstructed via safranal (2,6,6-trimethylcyclohexa-1,3-diene-1-carbaldehyde); smells metallic, bitter-iodine, honeyed hay, and supple suede, pairing classically with rose and oud."
+    },
+    {
+      "name": "Ginger",
+      "family": "Spicy",
+      "desc": "Zingiber officinale rhizome CO2 extract or steam distillate rich in zingiberene and citral; sparkling, lemony, fizzy warmth that keeps citrus openings alive far past normal monoterpene evaporation."
+    },
+    {
+      "name": "Oud",
+      "family": "Woody",
+      "desc": "Pathological oleoresin formed inside Aquilaria trees (native across northern Myanmar, Assam, and mainland/maritime SE Asia) after fungal infection induces defensive sesquiterpenes and chromones. Spans balsamic-woody bitterness to smoky, leathery, or fermented-animalic depth."
+    },
+    {
+      "name": "Sandalwood",
+      "family": "Woody",
+      "desc": "Heartwood oil of Santalum album (Mysore/Indian) or S. spicatum (Australian); cis-alpha- and cis-beta-santalol create extraordinarily tenacious, milky, lactonic-woody skin warmth with minimal sharp top-note edges."
+    },
+    {
+      "name": "Vetiver",
+      "family": "Woody",
+      "desc": "Steam-distilled rootlets of tropical grass Chrysopogon zizanioides containing over 150 sesquiterpenes (khusimol, alpha-/beta-vetivone). Haitian vetiver smells bright, green-grapefruit, and clean-rooty; Javanese vetiver runs dark, smoky, and earth-leathery."
+    },
+    {
+      "name": "Thanaka",
+      "family": "Woody",
+      "desc": "Ground bark paste of Hesperethusa crenulata / Limonia acidissima worn daily across Myanmar; its subtle natural scent combines dry sandalwood-adjacent woodiness with coumarin derivatives (marmesin, suberosin) and faint citrus-leaf linalool."
+    },
+    {
+      "name": "Cedarwood",
+      "family": "Woody",
+      "desc": "Dry, structural wood oils from botanically distinct conifers: Virginia/Texas juniper cedars (cedrol, thujopsene—sharp pencil shavings) versus Atlas/Himalayan true Cedrus (himachalenes—warmer, camphoraceous, subtly animalic)."
+    },
+    {
+      "name": "Guaiac Wood",
+      "family": "Woody",
+      "desc": "Dense South American Bulnesia sarmientoi heartwood rich in guaiol and bulnesol; soft, smoky tea-rose, bacon-char trace, and velvety balsamic wood with very low volatility."
+    },
+    {
+      "name": "Hinoki",
+      "family": "Woody",
+      "desc": "Japanese cypress (Chamaecyparis obtusa) wood oil rich in alpha-pinene, bornyl acetate, and hinokitiol; dry, temple-timber crispness with lemony-camphor serenity."
+    },
+    {
+      "name": "Cypress",
+      "family": "Woody",
+      "desc": "Cupressus sempervirens needle and twig distillate combining turpentine-fresh alpha-pinene and delta-3-carene with warm amber-labdanum undertones into Mediterranean forest dryness."
+    },
+    {
+      "name": "Iso E Super",
+      "family": "Woody",
+      "desc": "[Aroma molecule] Octahydrotetramethylacetonaphthone blend whose trace isomer Arborone drives its velvety cedar-ambergris halo; intermittently saturates olfactory receptors so it seems to vanish and reappear on skin."
+    },
+    {
+      "name": "Javanol",
+      "family": "Woody",
+      "desc": "[Aroma molecule] Givaudan spiro-cyclopropane sandalwood odorant with an ultra-low detection threshold (~0.5 pg/L air), delivering radiant, creamy-rosy metallic sandalwood longevity without harvesting endangered Santalum album."
+    },
+    {
+      "name": "Oakmoss",
+      "family": "Chypre",
+      "desc": "Solvent-extracted lichen Evernia prunastri growing on oak bark; smells of damp forest floor, bark, and sea-salt ink, now rectified to remove sensitizing atranol and chloroatranol per IFRA limits."
+    },
+    {
+      "name": "Patchouli",
+      "family": "Chypre",
+      "desc": "Fermented, dried, steam-distilled leaves of Southeast Asian Pogostemon cablin; sesquiterpene alcohol (-)-patchoulol produces dark, camphoraceous, wet-soil and dark-cacao richness—cleanly fractionated in modern 'Clearwood' or 'Patchouli Coeur'."
+    },
+    {
+      "name": "Veramoss",
+      "family": "Chypre",
+      "desc": "[Aroma molecule] Methyl 2,4-dihydroxy-3,6-dimethylbenzoate (Evernyl / methyl atrarate); crystalline phenolic ester replicating the dry, powdery-earthy core of natural oakmoss without atranol contact allergy."
+    },
+    {
+      "name": "Labdanum",
+      "family": "Amber & Resinous",
+      "desc": "Sticky oleoresin exuded by Mediterranean rockrose Cistus ladanifer leaves to prevent desiccation; warm, leathery, plum-balsamic, and faintly animalic, forming the classic 'amber' accord when paired with vanillin."
+    },
+    {
+      "name": "Frankincense",
+      "family": "Amber & Resinous",
+      "desc": "Boswellia sacra/carterii oleogum tears; steam distillation captures bright alpha-pinene, limonene, and octyl acetate (cool lemon-mineral lift), while resinoids retain heavy boswellic church-smoke base warmth."
+    },
+    {
+      "name": "Myrrh",
+      "family": "Amber & Resinous",
+      "desc": "Commiphora myrrha gum resin rich in furanoeudesma-1,3-diene and curzerene; bitter, medicinal, licorice-mushroom, and cool-earthy rather than sweet, grounding dense ambers."
+    },
+    {
+      "name": "Benzoin",
+      "family": "Amber & Resinous",
+      "desc": "Balsamic bark resin from Southeast Asian Styrax tonkinensis (Siam benzoin, rich in coniferyl benzoate and vanillin—creamy almond-vanilla) or S. paralleloneurus (Sumatra benzoin, more cinnamic-spicy)."
+    },
+    {
+      "name": "Elemi",
+      "family": "Amber & Resinous",
+      "desc": "Canarium luzonicum tree resin native to the Philippines; limonene, alpha-phellandrene, and elemol bridge sparkling lemon-pepper top notes seamlessly down into frankincense and wood hearts."
+    },
+    {
+      "name": "Incense",
+      "family": "Amber & Resinous",
+      "desc": "Pyrogenic temple-smoke accord combining olibanum (frankincense), rectified birch/cade phenols, myrrh, cedar, and aldehydes to evoke smoldering joss sticks and cool stone."
+    },
+    {
+      "name": "Ambroxan",
+      "family": "Amber & Resinous",
+      "desc": "[Aroma molecule] (-)-Ambrox (dodecahydrotetramethylnaphthofuran), the key odorant of aged oceanic ambergris synthesized sustainably from clary-sage sclareol; dry, mineral, salty-woody, and intensely diffusive."
+    },
+    {
+      "name": "Vanilla",
+      "family": "Gourmand",
+      "desc": "Cured pods of Vanilla planifolia orchid; unlike pure crystalline vanillin (~2% of bean mass), natural absolute contains >200 trace phenols, guaiacol, and fatty esters adding smoky, boozy, dark-rum leather complexity."
+    },
+    {
+      "name": "Tonka Bean",
+      "family": "Gourmand",
+      "desc": "Fermented seeds of Dipteryx odorata coated in natural coumarin crystals (1–3% by weight), smelling of warm marzipan, cherry pipe tobacco, toasted hay, and pistachio."
+    },
+    {
+      "name": "Coffee",
+      "family": "Gourmand",
+      "desc": "Roasted Coffea arabica CO2 extract or accord driven by alkylpyrazines and furfurylthiol; bitter, dark-roasted tension that cuts excessive vanillic sweetness unless drowned in lactones."
+    },
+    {
+      "name": "Cacao",
+      "family": "Gourmand",
+      "desc": "Solvent-extracted Theobroma cacao nib absolute; dry, dusty, unsweetened dark-chocolate bitterness rich in tetramethylpyrazine and isoamyl phenylacetate that pairs naturally with patchouli and iris."
+    },
+    {
+      "name": "Vanillin",
+      "family": "Gourmand",
+      "desc": "[Aroma molecule] 4-Hydroxy-3-methoxybenzaldehyde, synthesized since 1874 from coniferin, eugenol, or guaiacol; creamy, powdery comfort anchor of Jicky (1889) and Shalimar (1925) that darkens juice over time via Schiff bases."
+    },
+    {
+      "name": "Ethyl Maltol",
+      "family": "Gourmand",
+      "desc": "[Aroma molecule] 2-Ethyl-3-hydroxy-4-pyrone; four to six times more potent than natural maltol, radiating spun caramel, toasted sugar, and strawberry cotton-candy warmth even at 0.1–0.5% dosing."
+    },
+    {
+      "name": "Leather",
+      "family": "Leather & Musk",
+      "desc": "Perfumed hides gave perfumery its guild origins; reconstructed via smoky birch tar (Russian leather), sharp green-bitter isobutyl quinoline, labdanum, saffron, or soft suederal musks."
+    },
+    {
+      "name": "Birch Tar",
+      "family": "Leather & Musk",
+      "desc": "Rectified dry-distilled bark of Betula pendula; rich in guaiacol, cresols, and xylenols historically rubbed onto Russian cavalry boots for waterproofing, delivering campfire-charred saddle smoke."
+    },
+    {
+      "name": "Tobacco",
+      "family": "Leather & Musk",
+      "desc": "Unburned cured Nicotiana tabacum leaf absolute (free of toxic nicotine after rectification) containing damascenone, megastigmatrienone, and coumarin—honeyed dried-fruit, hay, whiskey-cask, and warm tea leaf."
+    },
+    {
+      "name": "Ambrette",
+      "family": "Leather & Musk",
+      "desc": "Distilled seeds of tropical Hibiscus abelmoschus yielding ambrettolide—perfumery's premier botanical macrocyclic musk—with soft skin-musk warmth accented by pear brandy and clary-sage nuttiness."
+    },
+    {
+      "name": "Galaxolide",
+      "family": "Leather & Musk",
+      "desc": "[Aroma molecule] Classic polycyclic isochroman musk (1965); clean, sweet blackberry-laundry skin fixative used at massive doses in 1980s–90s compositions, though specific anosmia to its 258 Da bulk is common."
+    },
+    {
+      "name": "Cashmeran",
+      "family": "Leather & Musk",
+      "desc": "[Aroma molecule] Indanone derivative (IFF, 1968) straddling musk, damp concrete after rain, spicy pine-applewood, and tactile wool sweater warmth; markedly more volatile and velvety than classic macrocyclic musks."
+    }
+  ]
+}

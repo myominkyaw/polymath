@@ -1,0 +1,205 @@
+{
+  "topic": "history",
+  "cards": [
+    {
+      "q": "Which four languages are inscribed side-by-side on Bagan's 1113 CE Myazedi (Rajakumar) stone pillars?",
+      "a": "Pali, Old Mon, Old Burmese, and Pyu.",
+      "why": "Comparing those four parallel inscriptions allowed Charles Otto Blagden in 1911 to decipher the extinct Pyu script and establish exact contemporary dates for King Kyansittha's reign."
+    },
+    {
+      "q": "How did medieval Bagan feed a dense temple-building capital inside Upper Myanmar's semi-arid Dry Zone?",
+      "a": "By shipping irrigated paddy via the Ayeyarwady from perennial weir-fed granary districts (taik) such as Kyaukse and Minbu.",
+      "why": "Because Bagan itself received only around 600 to 800 millimeters of annual rainfall, royal power depended on controlling distant irrigated river valleys connected by water transport."
+    },
+    {
+      "q": "In Michael Aung-Thwin's institutional model of Bagan, what fiscal dilemma was created by wuttagan endowments?",
+      "a": "Perpetual tax-exempt land and labor donations to monasteries steadily eroded the crown's taxable revenue and manpower base.",
+      "why": "Recorded on stone curses to deter confiscation, expanding monastic glebe lands periodically forced Burmese kings to launch sasana purification audits to reclaim state resources."
+    },
+    {
+      "q": "What primary evidence recovered at Sri Ksetra's Khin Ba mound attests to early Buddhist textual culture among the Pyu?",
+      "a": "Twenty gold-leaf manuscript plates inscribed in Pali with early southern Indian-derived script (circa fifth to sixth century CE).",
+      "why": "These repousse and incised gold leaves preserve canonical Pali excerpts that rank among the oldest surviving physical Pali texts found anywhere in Asia."
+    },
+    {
+      "q": "Why did Restored Taungoo King Thalun permanently move Myanmar's royal capital inland from coastal Bago back to Inwa in 1635?",
+      "a": "To anchor the dynasty directly inside Upper Myanmar's reliable irrigated heartland and dense Burman manpower pool rather than volatile maritime politics.",
+      "why": "Paired with his 1637–1638 kingdom-wide revenue and ahmu-dan service census, Thalun's inland consolidation stabilized dynastic rule for more than a century."
+    },
+    {
+      "q": "What combination of military tactics and ecology defeated four Qing invasions of Konbaung Myanmar between 1765 and 1769?",
+      "a": "Shock-absorbing timber-and-earth river stockades backed by flintlock musketry and war boats, compounded by lethal malaria and dysentery among Qing troops.",
+      "why": "Tropical disease decimated Manchu and Green Standard garrisons while Burmese stockade lines severed river supply routes, forcing Qing commander Fuheng into the 1769 truce at Kaungton."
+    },
+    {
+      "q": "What was the thathameda introduced during King Mindon's nineteenth-century reforms in Mandalay?",
+      "a": "A direct ten-percent household income tax assessed through local village boards to fund salaried officials instead of feudal tax-farming.",
+      "why": "After losing Lower Burma's port revenues to Britain in 1852, Mindon needed regular cash taxation to replace predatory myosa fiefs and finance state modernization."
+    },
+    {
+      "q": "How did the 1929 Great Depression transform land ownership across colonial Lower Burma's Ayeyarwady Delta?",
+      "a": "Collapsing global rice prices triggered mass mortgage defaults that transferred roughly half of delta farmland to non-agriculturist landlords, especially Chettiar moneylenders.",
+      "why": "Because frontier swamp clearing had been leveraged on seasonal crop loans collateralized by land titles, sudden deflation dispossessed hundreds of thousands of smallholders and fueled the 1930 Saya San rebellion."
+    },
+    {
+      "q": "Which ethnic Frontier groups actually signed the February 12, 1947 Panglong Agreement alongside Aung San?",
+      "a": "Shan saohpas, Kachin duwas, and Chin representatives.",
+      "why": "Karen leaders attended only as non-signing observers and Mon, Karenni, and Arakanese delegates were absent, leaving major constitutional autonomy questions unresolved at independence."
+    },
+    {
+      "q": "Why did mechanical steam rice-milling trigger severe beriberi outbreaks across late nineteenth-century colonial prisons and labor camps in Burma and Southeast Asia?",
+      "a": "Polishing white rice stripped away the outer pericarp and aleurone bran layers containing thiamine (vitamin B1).",
+      "why": "Until Gerrit Grijns recognized nutritional deficiency in 1901, physicians trained in germ theory hunted in vain for a bacterial toxin rather than restoring unmilled grain."
+    },
+    {
+      "q": "What methodological principle made the circa 400 BCE Hippocratic treatise On the Sacred Disease a watershed in medical history?",
+      "a": "Insisting that epilepsy has a wholly natural anatomical cause in the brain rather than divine wrath or demonic possession.",
+      "why": "Even though its specific phlegm hypothesis was erroneous, rejecting supernatural causation made neurological illness subject to uniform empirical observation rather than ritual purification."
+    },
+    {
+      "q": "How did Ibn al-Haytham (Alhazen) refute ancient Greek extramission theories of vision in his eleventh-century Book of Optics?",
+      "a": "By combining ocular evidence—bright-light pain and afterimages—with dark-room pinhole camera obscura experiments proving light enters the eye linearly from external objects.",
+      "why": "If the eye emitted sensing rays outward rather than receiving physical light inward, dazzling glare could neither injure the retina nor leave persistent closed-eye afterimages."
+    },
+    {
+      "q": "What anatomical error in Galenic cardiology did Ibn al-Nafis overturn in his 1242 commentary on Avicenna's Canon?",
+      "a": "The claim that blood crosses directly from the right to the left ventricle through invisible pores in the interventricular septum.",
+      "why": "Observing that the ventricular septum is solid, non-porous muscle, Ibn al-Nafis deduced that right-ventricular blood must traverse the pulmonary artery and lungs to reach the left heart."
+    },
+    {
+      "q": "What quantitative argument did William Harvey use in 1628 to prove blood must circulate in a closed loop?",
+      "a": "Multiplying even a minimal estimate of left-ventricular stroke volume by heartbeats over thirty minutes yielded an output exceeding the entire body's blood volume and daily food intake.",
+      "why": "Because the liver could not possibly synthesize gallons of new blood from meals every hour without rupturing the arteries, arterial outflow had to return continuously through the veins."
+    },
+    {
+      "q": "Why did scurvy recur on late nineteenth-century British naval polar expeditions despite James Lind's 1747 citrus trial and the 1795 Admiralty lemon-juice mandate?",
+      "a": "The Royal Navy substituted cheaper West Indian acid limes low in vitamin C and processed the juice through copper tubing that oxidized remaining ascorbate.",
+      "why": "Because vitamin C had not yet been chemically identified, the failure of degraded lime rations misled Victorian physicians into blaming bacterial ptomaines in tinned meat."
+    },
+    {
+      "q": "What crucial epidemiological advantage did Edward Jenner's 1796 cowpox vaccination hold over traditional smallpox variolation?",
+      "a": "Cowpox conferred cross-immunity against smallpox without making the inoculated person contagious for lethal variola major.",
+      "why": "Although Asian, African, and Ottoman variolation cut individual smallpox mortality ten-fold, variolated patients shed live smallpox virus capable of sparking deadly outbreaks among unimmunized contacts."
+    },
+    {
+      "q": "What tragic event gave Ignaz Semmelweis his 1847 breakthrough linking morning autopsies to puerperal fever at Vienna General Hospital?",
+      "a": "Forensic pathologist Jakob Kolletschka died after an autopsy scalpel prick with postmortem septic lesions identical to those of mothers dying of childbed fever.",
+      "why": "Recognizing that physicians and students transferred cadaveric matter to laboring women during pelvic exams led Semmelweis to institute chlorinated-lime hand scrubbing that plunged clinic mortality below two percent."
+    },
+    {
+      "q": "Beyond the famous Soho Broad Street pump, what was John Snow's decisive 'Grand Experiment' during London's 1854 cholera epidemic?",
+      "a": "Comparing intermingled South London households served on the same streets by two water companies drawing from sewage-polluted downstream Thames water versus clean upstream water.",
+      "why": "Customers of Southwark and Vauxhall suffered 315 cholera deaths per 10,000 houses versus 37 per 10,000 for Lambeth customers, refuting neighborhood air miasma via a natural quasi-randomized comparison."
+    },
+    {
+      "q": "Why could Alexander Fleming not turn penicillin into a systemic clinical antibiotic in 1928 without the later Oxford and Peoria breakthroughs?",
+      "a": "Crude Penicillium notatum surface filtrates were chemically unstable and too low-yielding until Heatley's counter-current extraction and Peoria's submerged corn-steep fermentation with Penicillium chrysogenum.",
+      "why": "Early purified supplies were so scarce in 1941 Oxford that physicians had to re-extract excreted penicillin from their first patients' urine before American deep-tank reactors scaled output thousands-fold."
+    },
+    {
+      "q": "What methodological safeguard did Austin Bradford Hill pioneer in the 1948 British MRC streptomycin tuberculosis trial to prevent selection bias?",
+      "a": "Allocation concealment using random sampling numbers sealed inside sequentially numbered opaque envelopes opened only after patient enrollment.",
+      "why": "Earlier alternate-patient trials let admitting clinicians foresee who would get experimental therapy next and consciously or unconsciously steer particular patients into or out of treatment."
+    },
+    {
+      "q": "Which intact physiological mechanism allows Oral Rehydration Therapy (ORT) to rehydrate severe cholera patients even while cholera toxin drives massive secretory diarrhea?",
+      "a": "Intestinal brush-border sodium-glucose cotransport via SGLT1, which absorbs equimolar sodium and glucose together with osmotically coupled water.",
+      "why": "Deployed at scale by Dilip Mahalanabis in 1971 Bangladesh refugee camps where intravenous saline ran out, oral glucose-electrolyte packets reduced cholera mortality from roughly 30 percent to 3.6 percent."
+    },
+    {
+      "q": "How did Ge Hong's fourth-century medical manual guide Tu Youyou to isolate active artemisinin (qinghaosu) in October 1971?",
+      "a": "Its instruction to soak and wring fresh Artemisia annua in cold water rather than boiling prompted her to extract dried leaves at 34.6 degrees Celsius using diethyl ether.",
+      "why": "Low-temperature ether extraction preserved artemisinin's heat-fragile endoperoxide bridge, jumping antimalarial parasite clearance from erratic levels to 100 percent in animal trials."
+    },
+    {
+      "q": "What serendipitous laboratory delay helped Robin Warren and Barry Marshall first culture Helicobacter pylori in Perth in April 1982?",
+      "a": "A five-day Easter holiday prevented technicians from discarding gastric biopsy agar plates after the routine forty-eight-hour negative check.",
+      "why": "Because Helicobacter pylori grows slowly under microaerophilic conditions, standard two-day clinical incubation schedules had repeatedly thrown out live cultures before colonies became visible."
+    },
+    {
+      "q": "What biological mechanism did Katalin Kariko and Drew Weissman discover in 2005 that made synthetic therapeutic and vaccine mRNA clinically viable?",
+      "a": "Replacing uridine with modified nucleosides such as pseudouridine prevented Toll-like receptors (TLR3, TLR7, TLR8) from triggering destructive innate inflammatory rejection while boosting protein translation.",
+      "why": "Unmodified exogenous mRNA provoked severe dendritic-cell cytokine signaling and rapid translational shutdown until nucleoside modification mimicked endogenous mammalian tRNA and rRNA."
+    },
+    {
+      "q": "Which targeted epidemiological strategy enabled global smallpox eradication in the 1970s without achieving 100 percent population-wide vaccination everywhere?",
+      "a": "Surveillance-containment ('ring vaccination'), isolating detected cases and rapidly vaccinating all household and secondary contacts around each outbreak.",
+      "why": "Because smallpox lacked any animal reservoir or asymptomatic carrier state and had a two-week incubation period, encircling every visible case starved variola virus of susceptible chains of transmission."
+    },
+    {
+      "q": "Why did acute 'crowd diseases' such as measles only become endemic in humans after the Neolithic transition to dense agriculture?",
+      "a": "Domesticated herd animals provided zoonotic spillover sources while dense sedentary settlements exceeded the critical community size needed to sustain lifelong-immunizing acute viruses.",
+      "why": "In small mobile hunter-gatherer bands, fast-burning pathogens that either kill or confer permanent immunity quickly exhaust susceptible hosts and go locally extinct."
+    },
+    {
+      "q": "How do contemporary historians explain the simultaneous collapse of Mycenaean, Hittite, and Levantine palace states around 1200–1150 BCE?",
+      "a": "A tightly coupled systems collapse combining multi-decade megadrought, seismic clusters, disrupted tin-bronze trade routes, internal revolts, and seaborne migrant raids.",
+      "why": "Multi-proxy pollen cores, fault records, and Ugaritic letters show that 'Sea Peoples' raids were both a symptom and an accelerant of broader ecological and supply-chain breakdown rather than a lone external cause."
+    },
+    {
+      "q": "How do Ashoka's third-century BCE Brahmi rock and pillar edicts differ from later monastic legends about his reign?",
+      "a": "They present Dhamma primarily as non-sectarian civic ethics, restraint from violence, and mutual respect among brahmins, Buddhists, Jains, and Ajivikas rather than esoteric dogma.",
+      "why": "Deciphered by James Prinsep in 1837, contemporary inscriptions like Major Rock Edict XIII reveal an emperor managing pluralistic statecraft after the Kalinga war rather than the instant miracle tales of centuries-later chronicles."
+    },
+    {
+      "q": "What core macroeconomic conflict was debated at the 81 BCE Western Han court in the Discourses on Salt and Iron (Yantie Lun)?",
+      "a": "Whether the imperial state should operate profitable monopolies in salt, iron, and price stabilization to fund frontier defense or leave commerce and toolmaking in private hands under low agrarian taxes.",
+      "why": "Treasury minister Sang Hongyang argued indirect state monopolies spared peasants from crushing direct land levies needed to counter Xiongnu cavalry, whereas Confucian scholars charged monopolies bred shoddy tools and bureaucratic rent-seeking."
+    },
+    {
+      "q": "How was the causative pathogen of the sixth-century Plague of Justinian definitively identified after decades of historical skepticism?",
+      "a": "Ancient DNA extracted from sixth-century human tooth pulp across multiple European cemeteries sequenced early Yersinia pestis genomes carrying plague virulence plasmids.",
+      "why": "Paleogenomic sequencing settled the biological diagnosis of bubonic plague while leaving open the distinct quantitative debate over how severely mortality shrank late Roman tax bases."
+    },
+    {
+      "q": "Which material technology amplified the eighth- to tenth-century Abbasid translation movement across Baghdad, Cairo, and Cordoba?",
+      "a": "Rag-and-hemp papermaking adopted via Central Asia, providing an abundant, inexpensive alternative to Egyptian papyrus and animal parchment.",
+      "why": "Low-cost paper production enabled bureaucratic administration and private scholars alike to copy, critique, and circulate translated Greek, Sanskrit, and Pahlavi scientific texts at unprecedented scale."
+    },
+    {
+      "q": "Why did eleventh-century Northern Song China smelt over 100,000 tons of iron annually—levels unseen in Europe until the early Industrial Revolution?",
+      "a": "Timber shortages near Kaifeng drove metallurgists to fuel large blast furnaces with bituminous coal and coke aerated by waterwheel-driven double-acting bellows.",
+      "why": "Abundant coal-smelted iron supplied agricultural tools, canal hardware, bridges, and military ordnance across a monetized economy that also pioneered state paper currency."
+    },
+    {
+      "q": "What 2022 paleogenomic discovery pinpointed the immediate evolutionary origin just prior to the 1346–1353 Black Death pandemic?",
+      "a": "Yersinia pestis DNA from 1338–1339 Tian Shan burials at Kara-Djigach in Kyrgyzstan sitting directly at the ancestral root of the four-lineage plague 'Big Bang' polytomy.",
+      "why": "Matched against Syriac tombstones explicitly recording deaths from pestilence in 1338–1339, those genomes placed the pandemic's diversification in Central Asia less than a decade before plague ships reached the Black Sea."
+    },
+    {
+      "q": "Why did Ming China halt Admiral Zheng He's Indian Ocean treasure fleets after 1433?",
+      "a": "Court fiscal officials prioritized defense spending against resurgent northern Mongol threats and maintenance of the inland Grand Canal over subsidized tributary armadas.",
+      "why": "Ending the costly state voyages reflected deliberate continental budget reallocation by an agrarian empire whose private merchants continued trading across Southeast Asia anyway."
+    },
+    {
+      "q": "What global monetary circuit linked Spanish colonial silver mines like Potosi directly to sixteenth- and seventeenth-century Ming China?",
+      "a": "Trans-Pacific Manila Galleons carried American silver to the Philippines to buy Chinese silk and porcelain demanded because Ming China collected unified taxes in silver bullion.",
+      "why": "Ming China's Single Whip tax reform turned the empire into the world's primary silver sink, elevating New World silver value in Asia to nearly double its European purchasing power."
+    },
+    {
+      "q": "Why did Johannes Gutenberg add antimony to lead and tin when casting movable metal printing type in mid-fifteenth-century Mainz?",
+      "a": "Lead-tin-antimony alloy melts easily, hardens rapidly, and expands slightly as it solidifies, pressing molten metal cleanly into every fine corner of the letter matrix.",
+      "why": "Without an alloy that expanded rather than shrank upon cooling inside the adjustable hand mold, mass-cast metal letters would have blurred and worn unevenly under screw-press pressure."
+    },
+    {
+      "q": "How did the Haitian Revolution (1791–1804) directly trigger the United States' 1803 Louisiana Purchase?",
+      "a": "The destruction of Charles Leclerc's French expeditionary army by Haitian guerrilla forces and yellow fever forced Napoleon Bonaparte to abandon his Caribbean-Mississippi imperial strategy.",
+      "why": "Without Saint-Domingue's sugar revenues to anchor a revived French American empire, Louisiana became an indefensible liability that Napoleon sold for fifteen million dollars to fund European war."
+    },
+    {
+      "q": "In Kenneth Pomeranz and Robert Allen's explanations of the Great Divergence, what twin economic factors made early inefficient steam engines profitable in eighteenth-century Britain before China's Yangtze Delta?",
+      "a": "High British real wages combined with ultra-cheap coal located directly at flooded mine pitheads, later reinforced by land-saving Atlantic 'ghost acreage.'",
+      "why": "Early Newcomen engines burned so much fuel that substituting capital machinery for human muscle paid off commercially only where labor was expensive and coal cost virtually nothing."
+    },
+    {
+      "q": "How did Meiji Japan finance rapid post-1868 industrialization and military modernization without falling into European sovereign debt traps like Khedival Egypt?",
+      "a": "By monetizing domestic agriculture through the 1873 cash Land Tax Reform, commuting samurai stipends, and earning foreign exchange from raw silk exports.",
+      "why": "Relying on domestic tax extraction and export earnings preserved Japanese fiscal autonomy until industrial capacity matured by the turn of the twentieth century."
+    },
+    {
+      "q": "What thermodynamic and agricultural barrier did the 1909–1913 Haber-Bosch process overcome?",
+      "a": "Cleaving atmospheric nitrogen's triple bond under high pressure over promoted iron catalysts to synthesize ammonia from nitrogen and hydrogen gas.",
+      "why": "Industrial nitrogen fixation lifted humanity's ancient cropland protein ceiling so profoundly that synthetic fertilizers now supply roughly half of the nitrogen atoms in living human tissues."
+    }
+  ]
+}

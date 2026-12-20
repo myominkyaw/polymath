@@ -1,0 +1,205 @@
+{
+  "topic": "mind",
+  "cards": [
+    {
+      "q": "In Amy Arnsten's prefrontal catecholamine model, why do both unmedicated ADHD and uncontrollable acute stress impair working memory?",
+      "a": "Prefrontal delay-cell firing follows an inverted-U curve: too little alpha-2A/D1 signaling causes noisy firing, while excessive stress-driven alpha-1/D1 activation actively shuts down recurrent PFC circuits.",
+      "why": "Optimal dorsolateral prefrontal signal-to-noise ratio requires a moderate 'Goldilocks' window of norepinephrine and dopamine before control defaults to subcortical habit pathways."
+    },
+    {
+      "q": "Why does selective norepinephrine transporter (NET) inhibition by atomoxetine elevate synaptic dopamine specifically inside the human prefrontal cortex without raising nucleus accumbens dopamine?",
+      "a": "Because dopamine transporters (DAT) are sparse in the prefrontal cortex, where promiscuous NET clears both norepinephrine and extracellular dopamine.",
+      "why": "In contrast, the ventral striatum expresses dense DAT, so blocking NET selectively boosts prefrontal catecholamine tone without triggering mesolimbic dopaminergic reward spikes."
+    },
+    {
+      "q": "According to Cortese and colleagues' 2018 Lancet Psychiatry network meta-analysis of 133 RCTs, how does optimal first-line ADHD stimulant choice differ between children and adults?",
+      "a": "Methylphenidate ranked first in balancing efficacy and tolerability for children and adolescents, whereas amphetamines ranked first for adults.",
+      "why": "Unlike methylphenidate's pure reuptake blockade, amphetamines also enter presynaptic terminals via VMAT2 and TAAR1 to drive impulse-independent catecholamine release."
+    },
+    {
+      "q": "What resting-state and task-fMRI network abnormality underlies mind-wandering intrusions during routine cognitive tasks in ADHD?",
+      "a": "Impaired suppression of the medial Default Mode Network when task-positive frontoparietal executive networks engage.",
+      "why": "Until novelty, urgency, or stimulant medication elevates catecholamine salience signals, competing Default Mode activity periodically hijacks attentional focus and inflates reaction-time variability."
+    },
+    {
+      "q": "Why is ADHD diagnosis frequently delayed until adulthood or medical residency in twice-exceptional (high-IQ) individuals?",
+      "a": "High verbal and fluid reasoning lets twice-exceptional learners mask working-memory and initiation deficits through last-minute improvisation until workload complexity exceeds raw working-memory capacity.",
+      "why": "Comparing their executive scores only against population norms rather than their own superior reasoning baseline hides clinically significant intra-individual executive impairment."
+    },
+    {
+      "q": "How do Peter Gollwitzer's 'implementation intentions' overcome ADHD prospective-memory failure at the point of performance?",
+      "a": "By linking a specific environmental cue to an immediate concrete micro-action in an 'If situation X occurs, then I will immediately do Y' format.",
+      "why": "Pre-committing the cue-action link offloads initiation from effortful top-down prefrontal deliberation onto rapid associative stimulus triggering."
+    },
+    {
+      "q": "In Akira Miyake and Naomi Friedman's latent-variable model of executive functions, what happens to 'response inhibition' once the shared Common EF factor is extracted?",
+      "a": "Response inhibition shows no remaining unique factor variance separate from Common EF, unlike Updating-specific and Shifting-specific components.",
+      "why": "Stopping a prepotent impulse largely reflects how strongly the prefrontal cortex maintains an active goal representation to bias downstream processing competition."
+    },
+    {
+      "q": "In Roediger and Karpicke's 2006 testing-effect experiment, why do learners repeatedly fall for the illusion that passive rereading beats self-testing?",
+      "a": "Massed rereading yields slightly higher recall five minutes later while creating effortless processing fluency, even though free-recall testing cuts one-week forgetting from over 50 percent down to 14 percent.",
+      "why": "Learners misinterpret momentary reading fluency as durable storage, missing how effortful retrieval actively reconsolidates and strengthens cue-target pathways."
+    },
+    {
+      "q": "How do Robert and Elizabeth Bjork distinguish 'storage strength' from 'retrieval strength' in human memory?",
+      "a": "Storage strength reflects permanent structural entrenchment of a trace, whereas retrieval strength reflects momentary accessibility right now.",
+      "why": "Because high current retrieval strength during cramming suppresses gains in storage strength, spacing reviews until recall feels genuinely effortful maximizes durable long-term retention."
+    },
+    {
+      "q": "Why does interleaving mixed diagnostic categories (such as mixed ECG arrhythmias) outperform blocked topic-by-topic study on delayed clinical exams?",
+      "a": "Interleaving forces working memory to contrastively discriminate subtle boundary features that tell look-alike categories apart rather than passively reapplying the previous item's template.",
+      "why": "Although blocked practice inflates immediate session scores and feels smoother, only mixed retrieval trains the initial diagnostic step of identifying which condition applies."
+    },
+    {
+      "q": "What structural advantage does Anki's modern FSRS algorithm hold over the classic 1987 SuperMemo SM-2 scheduler?",
+      "a": "FSRS models Difficulty, Stability, and Retrievability along an empirically fitted power-law forgetting curve rather than permanently slashing a heuristic ease factor into 'ease hell.'",
+      "why": "Fitting machine-learned parameters to actual review histories lets FSRS hit the same target retention rate with roughly 20 to 30 percent fewer daily reviews."
+    },
+    {
+      "q": "What is the 'expertise reversal effect' in John Sweller's Cognitive Load Theory?",
+      "a": "Step-by-step worked examples accelerate schema building in novices by preventing working-memory overload, yet degrade efficiency in advanced learners by imposing redundant extraneous load.",
+      "why": "Once complex clinical or mathematical schemas reside as single chunks in long-term memory, active problem retrieval beats guided instruction."
+    },
+    {
+      "q": "What experimental standard did Harold Pashler and colleagues show that VARK 'learning styles' consistently fail to meet?",
+      "a": "A randomized aptitude-by-treatment crossover interaction proving self-labeled visualizers beat verbalizers under visual teaching while verbalizers beat visualizers under verbal teaching on the same test.",
+      "why": "Instructional modality should match the domain's intrinsic structure—such as visual diagrams for anatomy and audio for cardiac auscultation—rather than student self-labels."
+    },
+    {
+      "q": "Why does caffeine temporarily abolish drowsiness without reducing Process S homeostatic sleep debt in Borbely's two-process sleep model?",
+      "a": "Caffeine competitively blocks basal forebrain A1 and A2A adenosine receptors without clearing the extracellular adenosine continuing to accumulate from waking neuronal ATP use.",
+      "why": "Once hepatic metabolism clears caffeine, the unreduced pool of accumulated adenosine binds unimpeded to trigger a steep rebound crash."
+    },
+    {
+      "q": "Which three synchronized electrophysiological rhythms couple during NREM slow-wave sleep to transfer hippocampal episodic memories into neocortical storage?",
+      "a": "Neocortical slow oscillations (<1 Hz), thalamocortical sleep spindles (11–16 Hz), and hippocampal sharp-wave ripples (80–200 Hz).",
+      "why": "Precise temporal nesting of hippocampal ripples inside thalamic spindles and cortical up-states drives compressed neural replay when acetylcholine levels are low."
+    },
+    {
+      "q": "What unique monoaminergic shift characterizes REM sleep and facilitates emotional memory depotentiation?",
+      "a": "Locus coeruleus norepinephrine firing shuts completely off while brainstem acetylcholine surges to waking-or-higher levels.",
+      "why": "Reactivating emotional memory traces inside a noradrenaline-free cortex allows informative content to integrate while stripping away acute autonomic stress tone."
+    },
+    {
+      "q": "What structural change did Maiken Nedergaard's group observe in vivo during slow-wave sleep that accelerated beta-amyloid clearance via the glymphatic pathway?",
+      "a": "Cortical interstitial space volume expanded by roughly 60 percent as central noradrenergic tone dropped, lowering resistance to AQP4-mediated cerebrospinal-interstitial fluid exchange.",
+      "why": "Wakeful locus coeruleus adrenergic signaling keeps extracellular channels narrow, restricting perivascular metabolite flushing largely to slow-wave sleep."
+    },
+    {
+      "q": "What dangerous dissociation did Van Dongen and Dinges (2003) uncover in healthy adults restricted to six hours of nightly time-in-bed for fourteen days?",
+      "a": "Objective vigilance lapses climbed linearly until matching forty-eight hours of total sleep loss, whereas subjective sleepiness ratings plateaued after just three days.",
+      "why": "Chronic partial sleep restriction impairs metacognitive self-monitoring alongside working memory, making sleep-deprived clinicians feel adapted while performing near severely impaired levels."
+    },
+    {
+      "q": "What exactly do midbrain VTA and substantia nigra dopamine neurons encode in Wolfram Schultz's reinforcement-learning recordings?",
+      "a": "Temporal-difference Reward Prediction Error: firing bursts to unexpected rewards or newly learned predictive cues, staying flat for expected rewards, and dipping below baseline when expected reward is omitted.",
+      "why": "Paired with Kent Berridge's dissociation of dopaminergic 'wanting' from opioid 'liking,' prediction-error coding explains intense compulsive pursuit even without subjective pleasure."
+    },
+    {
+      "q": "In hierarchical predictive coding models of the neocortex, what information travels upward along feedforward sensory pathways?",
+      "a": "Precision-weighted prediction errors representing only the residual mismatch between top-down cortical predictions and actual incoming sensory signals.",
+      "why": "Transmitting only unpredicted surprises upward saves immense metabolic energy compared to copying redundant expected sensory scenes across every cortical hierarchy."
+    },
+    {
+      "q": "In Vinod Menon's triple-network model, which cortical hub acts as the causal switch disengaging the Default Mode Network to recruit the Central Executive Network?",
+      "a": "The right anterior insula (fronto-insular cortex) within the Salience Network.",
+      "why": "Detecting behaviorally urgent internal or external events, the right fronto-insular hub triggers rapid network switching within tens of milliseconds."
+    },
+    {
+      "q": "Beyond physical room navigation, how does the medial entorhinal grid-cell hexagonal coordinate system contribute to higher human cognition?",
+      "a": "Human neuroimaging indicates six-fold hexagonal grid coding also maps non-spatial abstract conceptual spaces and relational hierarchies.",
+      "why": "Recycling spatial path-integration geometry allows the hippocampal-entorhinal system to compute vector distances and inferences across abstract clinical or semantic knowledge."
+    },
+    {
+      "q": "What did Michael Gazzaniga's split-brain experiments reveal through what he termed the left-hemisphere 'Interpreter'?",
+      "a": "When the isolated right hemisphere initiates an action unseen by the left hemisphere, the verbal left hemisphere instantly confabulates a sincere, coherent post-hoc reason for the behavior.",
+      "why": "Conscious verbal introspection routinely constructs plausible stories after the fact rather than enjoying transparent direct access to non-conscious causal modules."
+    },
+    {
+      "q": "How does Behavioral Timescale Synaptic Plasticity (BTSP), discovered in hippocampal CA1 in 2017, solve a major limitation of classical millisecond Hebbian STDP?",
+      "a": "Dendritic calcium plateau potentials open an asymmetric multi-second eligibility window capable of potentiating synaptic inputs active several seconds earlier during a single behavioral pass.",
+      "why": "Classical 10-to-40-millisecond STDP windows were far too brief to bind real-world episodic sequences unfolding over seconds without repetitive conditioning."
+    },
+    {
+      "q": "If an asymptomatic patient from a population with 1-in-1,000 disease prevalence tests positive on a screening test with 100 percent sensitivity and a 5 percent false-positive rate, roughly what is the true probability of disease?",
+      "a": "Approximately 2 percent (1 true positive out of roughly 51 total positive results per 1,000 people screened).",
+      "why": "Confusing 95 percent specificity with 95 percent positive predictive value reflects base-rate neglect, which vanishes when conditional probabilities are reframed as natural frequencies."
+    },
+    {
+      "q": "How does Keith Stanovich explain 'dysrationalia'—why high-IQ thinkers remain fully vulnerable to myside bias and cognitive traps?",
+      "a": "IQ tests measure algorithmic working-memory horsepower once engaged, not the Reflective Mind's epistemic disposition to detect intuitive conflict and override favored gut beliefs.",
+      "why": "Without reflective cognitive decoupling, superior verbal IQ simply equips thinkers to invent harder-to-refute rationalizations for their initial Type 1 intuitions."
+    },
+    {
+      "q": "In Wason's four-card task testing 'If a card shows a vowel, its reverse shows an even number' across cards E, K, 4, and 7, which exact pair must be flipped and why?",
+      "a": "E and 7, testing modus ponens (P) and modus tollens falsification (not-Q).",
+      "why": "Flipping 4 is a wasteful positive-test trap because the rule allows consonants on the back of even numbers, whereas finding a vowel behind 7 definitively falsifies the rule."
+    },
+    {
+      "q": "According to clinical diagnostic-error audits by Mark Graber and colleagues, what is the single most frequent cognitive failure mode in internal medicine?",
+      "a": "Premature closure—accepting an early plausible illness-script match and stopping the search for competing differentials or discordant findings.",
+      "why": "Countering premature closure requires explicit prospective falsification—asking which chart finding contradicts the working diagnosis—rather than generic lectures about bias awareness."
+    },
+    {
+      "q": "In Kahneman and Tversky's Prospect Theory, how does human risk appetite flip around a psychological reference point?",
+      "a": "Diminishing sensitivity and loss aversion make people risk-averse when protecting framed gains yet risk-seeking when gambling to avoid sure framed losses.",
+      "why": "Because losses hurt roughly twice as intensely as equivalent gains please, rewording identical surgical statistics from 90 percent survival to 10 percent mortality sharply alters physician and patient choices."
+    },
+    {
+      "q": "In Signal Detection Theory, how does defensive medicine (ordering low-threshold tests out of malpractice fear) change discriminability (d') versus decision criterion (c)?",
+      "a": "It shifts decision criterion c toward a liberal threshold—trading fewer misses for far more false alarms—while leaving underlying diagnostic discriminability d' completely unchanged.",
+      "why": "True gains in diagnostic skill require shifting the entire ROC curve outward via higher d' rather than sliding along the same fixed trade-off curve."
+    },
+    {
+      "q": "What surprising mathematical result did Robyn Dawes prove about 'improper linear models' versus holistic human expert clinical judgment?",
+      "a": "Simple linear checklists assigning equal +1 or -1 unit weights to standardized valid predictors consistently outperform unstructured expert intuitive synthesis.",
+      "why": "Humans perform worse than simple unit-weight scores like CURB-65 or Wells primarily because expert mental weighting drifts inconsistently across fatigue, recency, and vividness."
+    },
+    {
+      "q": "Why does 'decision hygiene' require clinical or forecasting team members to record blinded independent estimates before starting open group discussion?",
+      "a": "Open first-speaker comments trigger informational cascades that correlate group errors and amplify random occasion noise into false consensus.",
+      "why": "Because total squared error equals Bias-squared plus Noise-squared, aggregating truly independent judgments is one of the fastest ways to cancel unsystematic noise."
+    },
+    {
+      "q": "What starting habit most sharply separated Philip Tetlock's well-calibrated 'Superforecasters' from poorly calibrated pundit 'Hedgehogs'?",
+      "a": "Anchoring every prediction first on an impersonal 'outside-view' historical base rate from a relevant reference class before adjusting incrementally for unique case details.",
+      "why": "Jumping straight into vivid inside-view narratives induces systematic overconfidence unless tethered to empirical reference-class frequencies."
+    },
+    {
+      "q": "What is Berkson's bias (collider stratification bias) in hospital-based clinical observations?",
+      "a": "Two completely independent conditions in the general population appear spuriously negatively (or erroneously) correlated inside a hospital sample because having either condition increases admission probability.",
+      "why": "Conditioning an observation solely on hospitalized patients—a statistical collider driven by multiple diseases—creates illusory clinical associations absent in the community at large."
+    },
+    {
+      "q": "Why did Hilary Putnam's 'multiple realizability' argument shift philosophy of mind away from strict brain-state type-identity theory toward functionalism?",
+      "a": "Equating a mental state like pain strictly with mammalian C-fiber firing implausibly rules out pain in octopuses or non-mammalian circuits implementing the exact same functional causal role.",
+      "why": "Functionalism defines cognitive states at David Marr's computational and algorithmic levels rather than locking them exclusively to one specific biochemical substrate."
+    },
+    {
+      "q": "How does the physicalist 'Phenomenal Concept Strategy' answer Frank Jackson's Mary's Room thought experiment without conceding non-physical qualia?",
+      "a": "Upon first seeing red, Mary discovers zero new non-physical facts in nature, instead acquiring a new first-person sensory neural concept indexing the very same physical cortical state she already knew third-personally.",
+      "why": "Distinguishing modes of neural representation from metaphysical properties preserves complete physicalism while honoring why first-person experience feels genuinely novel."
+    },
+    {
+      "q": "How does Michael Graziano's Attention Schema Theory mechanistically explain why humans intuit consciousness as weightless, non-physical inner awareness?",
+      "a": "The brain builds a simplified, detail-stripped control model of its own attentional focus—an attention schema omitting underlying synaptic physics—and verbally reports that simplified model's contents.",
+      "why": "Just as the motor body schema tracks arm position without reporting individual muscle fibers, an internal model of attention naturally portrays awareness without physical machinery."
+    },
+    {
+      "q": "What core anatomical and temporal prediction separates Global Neuronal Workspace Theory (GNWT) from Integrated Information Theory (IIT) in adversarial consciousness trials?",
+      "a": "GNWT predicts consciousness requires late (~300 ms) frontoparietal 'ignition' broadcasting information globally, whereas IIT locates sustained phenomenal experience in a posterior cortical 'hot zone' independent of prefrontal executive broadcast.",
+      "why": "Pre-registered Cogitate Consortium experiments testing both predictions simultaneously demonstrated that neither unmodified theory passed every empirical stress test intact."
+    },
+    {
+      "q": "What is the 'Parity Principle' in Andy Clark and David Chalmers's Extended Mind thesis?",
+      "a": "If an external artifact or tool performs a reliable functional loop that we would readily classify as cognitive were it occurring inside the skull, that external process counts as part of the extended cognitive system.",
+      "why": "Under functional parity, structured external memory tools like clinical checklists or spaced-repetition decks operate as genuine coupled extensions of biological working memory."
+    },
+    {
+      "q": "In Derek Parfit's reductionist analysis of personal identity (Reasons and Persons), what replaces an indivisible lifelong Cartesian ego?",
+      "a": "Relation R: graded, overlapping chains of psychological connectedness (memories, intentions, dispositions) and causal continuity without any all-or-nothing metaphysical 'further fact.'",
+      "why": "Viewing identity across decades as a matter of degree rather than an unchanging essence aligns analytical philosophy with split-brain neuroscience and dissolves rigid ego-essentialism."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "topic": "geography",
+  "cards": [
+    {
+      "q": "Which physical force accounts for roughly 75–85% of tectonic plate motion, and why do plates like the Pacific move 4–5 times faster than Eurasia?",
+      "a": "Negative-buoyancy 'slab pull' from cold, dense subducting oceanic lithosphere transforming into eclogite",
+      "why": "Plates attached to sinking subducted slabs are actively dragged into the mantle, whereas slab-free continental plates rely mainly on much weaker mid-ocean ridge push and basal traction."
+    },
+    {
+      "q": "Why do continents preserve rocks over 3.8 billion years old whereas no intact ocean floor is older than ~200 million years?",
+      "a": "Felsic continental crust (~2.7 g/cm^3, ~35–40 km thick) is too buoyant to subduct permanently, unlike dense mafic oceanic crust (~2.95 g/cm^3)",
+      "why": "Cooling oceanic lithosphere rapidly exceeds asthenospheric density and recycles down subduction trenches, while lighter granitic cratons float permanently at the surface in isostatic equilibrium."
+    },
+    {
+      "q": "What type of plate boundary is Myanmar's ~1,200-km Sagaing Fault, and what is its approximate GPS-measured slip rate?",
+      "a": "An active right-lateral (dextral) continental strike-slip transform fault slipping at ~18–20 mm per year",
+      "why": "Linking Andaman Sea spreading centers to the Eastern Himalayan Syntaxis, the Sagaing Fault accommodates roughly half of the oblique northward shear between the Indian plate and Sundaland."
+    },
+    {
+      "q": "How did Myanmar's western Indo-Burman Ranges (Rakhine Yoma, Chin Hills, Naga Hills) form?",
+      "a": "As an active fold-and-thrust accretionary prism of Bengal Fan marine sediments scraped off the obliquely subducting Indian plate",
+      "why": "Eastward underthrusting of the Indian plate beneath the Burma microplate crumples thick off-scraped sandstones and shales upward while locking offshore Rakhine megathrust segments."
+    },
+    {
+      "q": "Why are limestone karst aquifers (such as across Shan State and Hpa-An) far more vulnerable to rapid waterborne pathogen spread than sandy alluvial aquifers?",
+      "a": "Carbonic-acid-dissolved limestone conduits channel groundwater like open pipes without slow granular pore filtration",
+      "why": "Whereas micron-scale sand pores trap and attenuate enteric microbes over months, fractured karst sinkholes and solution caverns can flush surface contaminants to village springs within hours of rainfall."
+    },
+    {
+      "q": "Why do major subtropical hot deserts—and Myanmar's winter dry-season high-pressure ridge—cluster near 25°–30° latitude?",
+      "a": "Upper-tropospheric air flowing poleward from the equatorial ITCZ subsides, compresses adiabatically, and dries out along the descending branch of the Hadley Cell",
+      "why": "Conserving angular momentum deflects poleward upper-air flow eastward into the subtropical jet near 30° latitude, forcing mass convergence aloft and dry, cloud-suppressing subsidence below."
+    },
+    {
+      "q": "Beyond basic land-sea heating contrast, what two large-scale mechanisms supercharge the South and Southeast Asian Summer Monsoon?",
+      "a": "Elevated mid-tropospheric heating over the 4.5-km Tibetan Plateau and cross-equatorial moisture transport via the low-level Somali Jet",
+      "why": "Heating the middle troposphere directly above Tibet flips the meridional pressure gradient, pulling Southern Hemisphere trade winds across the equator where Coriolis deflection curves them into the Bay of Bengal."
+    },
+    {
+      "q": "What thermodynamic process explains why Bagan and Magway receive only ~500–850 mm of rain per year while coastal Rakhine just west across the mountains gets ~4,500–5,500 mm?",
+      "a": "An orographic rain shadow caused by windward moist-adiabatic condensation on the Rakhine Yoma followed by leeward dry-adiabatic foehn warming",
+      "why": "Southwest monsoon air loses its moisture climbing the western Rakhine slopes and then warms at ~9.8 °C per kilometer descending into the Central Basin, evaporating clouds."
+    },
+    {
+      "q": "Why do severe Bay of Bengal tropical cyclones peak bimodally in April–May and October–November rather than mid-summer July–August?",
+      "a": "Strong vertical wind shear during the peak July–August southwest monsoon disrupts developing cyclone eyewalls",
+      "why": "During the pre- and post-monsoon transition windows, wind shear relaxes while sea-surface temperatures exceed 29 °C and river-fed freshwater barrier layers suppress cold-water upwelling."
+    },
+    {
+      "q": "How does massive freshwater runoff from the Ayeyarwady and Ganga-Brahmaputra rivers intensify Bay of Bengal cyclones right before landfall?",
+      "a": "Low-salinity river water floats a buoyant surface 'barrier layer' that blocks storm winds from stirring up deeper cold water",
+      "why": "Without normal hurricane-induced cold wake mixing to throttle surface evaporation, cyclones retain high ocean enthalpy flux across shallow delta shelves right up to coast impact."
+    },
+    {
+      "q": "Why is an ambient wet-bulb temperature approaching 31–35 °C physiologically lethal to humans even at rest in the shade with unlimited water?",
+      "a": "High ambient vapor pressure eliminates the skin-to-air evaporation gradient, disabling sweat evaporative cooling",
+      "why": "Once air cannot absorb sweat vapor below core body temperature (~37 °C), human basal metabolic heat (~80–100 W at rest) has no thermodynamic exit pathway and forces uncompensable hyperthermia."
+    },
+    {
+      "q": "How do El Niño events in the Pacific typically affect pre-monsoon and summer monsoon climate across Myanmar and mainland Southeast Asia?",
+      "a": "Eastward shifts in Pacific Walker Circulation induce anomalous atmospheric subsidence over Southeast Asia, intensifying April–May heatwaves and delaying or weakening monsoon rains",
+      "why": "When warm equatorial water sloshes toward Peru during El Niño, the ascending rain-producing branch of the Walker cell migrates away from the Maritime Continent and leaves descending dry air behind."
+    },
+    {
+      "q": "In which direction does wind-driven surface ocean Ekman transport move relative to steady wind in the Northern Hemisphere, and how does this feed rich coastal fisheries?",
+      "a": "Net Ekman transport moves 90° to the right of the wind direction, pulling surface water offshore under equatorward coastal winds to trigger cold nutrient upwelling",
+      "why": "Balancing vertical turbulent shear against rightward Coriolis deflection strips warm depleted surface water away from eastern ocean coasts and draws nitrate- and phosphate-rich deep water into sunlit zones."
+    },
+    {
+      "q": "Which two headwater rivers join north of Myitkyina at Myitsone to form the Ayeyarwady, and roughly what share of Myanmar does the Ayeyarwady-Chindwin system drain?",
+      "a": "The eastern glacier-fed N'Mai Kha and western Mali Kha; the combined basin drains ~60% (~411,000 km^2) of Myanmar",
+      "why": "Fed by eastern Himalayan snowmelt and intense monsoon erosion of young Cenozoic hills, the wholly domestic mainstem carries ~260–360 million tonnes of fertile silt southward each year."
+    },
+    {
+      "q": "Why does the Thanlwin (Salween) lack a classic protruding river delta at Mawlamyine despite being longer than the Ayeyarwady?",
+      "a": "Macrotidal currents (4–7 m tides) inside the funnel-shaped Gulf of Martaban continuously resuspend and disperse its sediment",
+      "why": "Confined upstream inside bedrock Shan gorges, the Thanlwin dumps its silt directly into an energetic macrotidal estuary whose tidal shear sweeps mud across a vast turbid shelf instead of building lobes."
+    },
+    {
+      "q": "What is the 'Three Parallel Rivers' geological phenomenon in northwestern Yunnan just east of Kachin State?",
+      "a": "The Thanlwin (Salween), Lancang (Mekong), and Jinsha (Yangtze) flow southward side by side in deep gorges within <70 km before diverging to three distant seas",
+      "why": "Crustal shortening and clockwise shear around the Eastern Himalayan Syntaxis pinched neighboring Tibetan valleys together before fault-guided river capture deflected the Yangtze abruptly eastward at Shigu."
+    },
+    {
+      "q": "What unique hydraulic reversal occurs twice every year along Cambodia's Tonlé Sap River?",
+      "a": "Monsoon swelling of the Mekong at Phnom Penh reverses the Tonlé Sap River upstream from June to October, expanding Tonlé Sap Lake fivefold in area before draining back in November",
+      "why": "When peak Mekong flood stage rises higher than the lake surface, hydraulic head pushes silt-rich water backward into surrounding flooded forests, powering a massive synchronized freshwater fishery."
+    },
+    {
+      "q": "What geological process actually formed the basin of Inle Lake on the Shan Plateau?",
+      "a": "Tectonic pull-apart faulting (graben subsidence) combined with carbonate karst dissolution—not volcanism",
+      "why": "Extensional strike-slip splays east of the Sagaing Fault dropped a N–S limestone valley block at ~880 m elevation, creating a shallow calcium-bicarbonate basin bordered by folded carbonate hills."
+    },
+    {
+      "q": "According to the Hjulström sediment-transport curve, why does eroding fine riverbed clay require faster water currents than eroding much heavier sand grains?",
+      "a": "Electrostatic surface charges bind microscopic clay platelets into a smooth, cohesive mud bed that resists hydraulic lift",
+      "why": "Loose sand grains lack cohesive attraction and roll easily at moderate flow speeds, whereas cohesive clay resists erosion strongly until lifted—after which it stays suspended down to near-zero velocity."
+    },
+    {
+      "q": "Why are deltas like the Ayeyarwady and Mekong sinking relative to sea level up to several times faster than global ocean warming/melting alone (~3–4 mm/yr)?",
+      "a": "Upstream dam sediment trapping, riverbed sand mining, and groundwater-extraction compaction cause local land subsidence of 1–4 cm per year",
+      "why": "Starving a delta of fresh monsoon silt while pumping deep aquifers collapses clay pore spaces, letting dry-season tidal saltwater wedges push dozens of kilometers inland."
+    },
+    {
+      "q": "What are the four north-to-south physiographic provinces that make up Myanmar's geological architecture?",
+      "a": "The Western Fold Belt (Indo-Burman Ranges), Central Cenozoic Basin, Eastern Highland (Shan Plateau), and Tanintharyi granitic coastal range",
+      "why": "Sequential accretion of Gondwana-derived terranes and ongoing Indian subduction organized Myanmar into parallel N–S structural belts separated by the Central Volcanic Arc and Sagaing Fault."
+    },
+    {
+      "q": "Which peak is the highest mountain in Myanmar and all of Southeast Asia, and how high does it reach?",
+      "a": "Hkakabo Razi at 5,881 meters in northernmost Kachin State (Putao District)",
+      "why": "Positioned where the eastern Himalaya meets the Hengduan ranges, Hkakabo Razi supports ASEAN's only alpine glaciers and anchors a 5,000-meter vertical sky-island biodiversity gradient."
+    },
+    {
+      "q": "Why do Asian placental mammals like tigers and elephants occur natively on Sumatra, Java, and Borneo, yet stop abruptly across the narrow Lombok Strait at Wallace's Line?",
+      "a": "Pleistocene sea-level drops (-120 m) exposed the shallow Sunda Shelf ('Sundaland') as dry land, whereas the >300-m-deep Lombok and Makassar straits remained permanent ocean barriers",
+      "why": "Bathymetry dictated ice-age land bridges: shallow continental shelves united Borneo and Bali with mainland Asia while deep oceanic trenches kept Wallacea and marsupial-rich Australasia isolated."
+    },
+    {
+      "q": "What bathymetric bottleneck defines 'Malaccamax' (~20 m vessel draft) for oil tankers and container ships between the Indian and Pacific oceans?",
+      "a": "Shallow ~25-meter sand-wave sills and the 2.8-km-wide Phillips Channel inside the Strait of Malacca",
+      "why": "Ultra-large crude carriers drawing deeper than ~20 meters risk grounding in the Singapore-Malacca approaches and must detour over 1,600 kilometers southward through Indonesia's deep Lombok Strait."
+    },
+    {
+      "q": "How do the metamorphic pressure-temperature origins of Hpakant jadeite and Mogok rubies contrast tectonically?",
+      "a": "Hpakant jadeite formed at high pressure and low temperature (250–400 °C) in a cold subduction channel, whereas Mogok rubies formed at high temperature (>650 °C) in collision-metamorphosed marble",
+      "why": "True sodium-aluminum jadeite requires high-pressure subduction serpentinite melanges, while low-iron calcitic marble cooked during continental collision lets chromium-doped corundum fluoresce bright red."
+    },
+    {
+      "q": "Why do intact coastal mangrove belts sequester 3 to 5 times more carbon per hectare ('blue carbon') than upland tropical rainforests?",
+      "a": "Waterlogged tidal mud blocks oxygen diffusion, halting aerobic decay and preserving buried root peat for millennia",
+      "why": "While upland rainforest leaf litter oxidizes rapidly back to CO2 on warm aerobic forest floors, anoxic intertidal mangrove sediments lock organic carbon underground alongside wave-damping prop roots."
+    },
+    {
+      "q": "What tectonic process created Mount Popa, the Monywa copper deposits, and the alkaline Spirulina crater lakes of Twyn Taung?",
+      "a": "Calc-alkaline arc magmatism and phreatomagmatic steam explosions above the eastward-subducting Indian plate",
+      "why": "Dehydration fluids rising off the subducting Indian slab triggered mantle-wedge melting along Myanmar's Central Volcanic Line, building stratovolcanoes and blasting groundwater-fed maar craters."
+    },
+    {
+      "q": "What does Carl Friedrich Gauss's 1827 *Theorema Egregium* prove about every flat world map?",
+      "a": "Because a sphere and a flat plane have different intrinsic Gaussian curvatures, no flat map projection can simultaneously preserve true areas and true local angles without distortion",
+      "why": "Conformal projections like Mercator preserve exact compass angles only by inflating high-latitude areas massively, whereas equal-area maps like Equal Earth preserve area ratios by shearing shapes."
+    },
+    {
+      "q": "Why is the summit of Mount Chimborazo in Ecuador (6,263 m) actually 2.1 km farther from Earth's center than Mount Everest (8,849 m)?",
+      "a": "Centrifugal force from Earth's rotation creates a 21.4-km equatorial bulge (an oblate ellipsoid), elevating near-equatorial surfaces relative to 28°N",
+      "why": "Measured from Earth's center of mass rather than local mean sea level, Chimborazo at 1.5°S rides near the peak of the WGS 84 equatorial radius bulge while Everest sits nearly halfway up toward 30°N."
+    },
+    {
+      "q": "What is the 'Indian Ocean Geoid Low' just southwest of Sri Lanka and the Bay of Bengal?",
+      "a": "Earth's deepest gravitational anomaly, where hot low-density mantle plumes pull undisturbed mean sea level ~106 meters below the reference ellipsoid",
+      "why": "Because the ocean surface settles along an equipotential gravity surface (the geoid), lower subsurface mass density beneath the northern Indian Ocean draws seawater slightly outward toward denser regions."
+    },
+    {
+      "q": "Why does the shortest flight path from Southeast Asia to North America arc steeply northward near Alaska or the Arctic instead of tracking straight east across a flat map?",
+      "a": "The shortest distance between two points on a sphere is a great circle—formed by a plane passing through Earth's center—rather than a constant-latitude parallel",
+      "why": "Away from the equator, lines of constant latitude are small circles curving inefficiently around Earth's axis, whereas Mercator maps make longer constant-bearing rhumb lines look deceptively straight."
+    },
+    {
+      "q": "What fundamental geophysical conclusion follows from Earth's bimodal hypsometric curve (elevation peaks near +100–840 m and -3,700–4,300 m)?",
+      "a": "Earth possesses two chemically distinct types of crust—buoyant continental and dense oceanic—floating at separate isostatic levels",
+      "why": "A single chemically uniform crust crumpled randomly would produce a single bell curve of elevations rather than two sharp plateaus separated by a 4.5-kilometer vertical step."
+    },
+    {
+      "q": "Which standard meridian defines Myanmar Standard Time (UTC+06:30), and why does a half-hour offset suit Myanmar's geography so well?",
+      "a": "97°30' East longitude, centered neatly midway between 90°E (UTC+6) and 105°E (UTC+7) right across Myanmar's ~92°E–101°E span",
+      "why": "Because solar noon shifts by 4 minutes per degree of longitude, anchoring clocks at 97.5°E keeps Yangon (~96.15°E) and Mandalay (~96.08°E) within roughly 5–6 minutes of true astronomical midday."
+    },
+    {
+      "q": "Why do maritime cities like London (51.5°N) experience mild ~12–15 °C annual seasonal swings while inland Eurasian cities at the exact same latitude swing by 35–45 °C?",
+      "a": "Oceans possess ~4× higher specific heat capacity than rock, transmit sunlight tens of meters deep, mix turbulently, and buffer heat via evaporation",
+      "why": "Opaque continental soil heats and radiates solely from a thin top layer, whereas prevailing westerlies carry massive stored ocean thermal inertia across western maritime coasts."
+    },
+    {
+      "q": "What defines an 'endorheic' river basin, and why did diverting inflow rivers shrink the Aral Sea by ~90% in volume?",
+      "a": "A closed internal watershed with no outlet to the ocean, where lake area shrinks until surface evaporation drops to match reduced river inflow",
+      "why": "Because water exits a terminal lake exclusively by evaporation while dissolved ions stay behind, diverting the Amu Darya and Syr Darya for cotton forced rapid area collapse and hypersalinization."
+    },
+    {
+      "q": "Why do cleared equatorial rainforest uplands often lose crop fertility within a few years whereas loess plateaus and monsoon river floodplains sustained dense civilizations for millennia?",
+      "a": "Hot year-round rain leaches ancient upland tropical oxisols of soluble mineral nutrients, whereas glacial loess and seasonal river silt continuously supply fresh weatherable cations and clays",
+      "why": "Rainforest lushness lives inside tight surface biomass recycling rather than deep soil reserves, while annual Ayeyarwady, Mekong, or Nile silt replenishes mineral phosphorus and potassium automatically."
+    },
+    {
+      "q": "Under the 1982 UN Convention on the Law of the Sea (UNCLOS), how far offshore do a coastal state's Territorial Sea and Exclusive Economic Zone (EEZ) extend?",
+      "a": "12 nautical miles (~22 km) for full Territorial Sea sovereignty and 200 nautical miles (~370 km) for Exclusive Economic Zone resource rights",
+      "why": "That 200-nautical-mile radius grants even a tiny isolated habitable island over 430,000 km^2 of exclusive marine fishery and seabed jurisdiction, and up to 350 nautical miles on extended continental shelves."
+    },
+    {
+      "q": "What does 'urban primacy' mean in human geography, and why is it especially pronounced in Southeast Asia (such as Bangkok and historically Yangon)?",
+      "a": "A city hierarchy where one dominant metropolis dwarfs the second-largest city severalfold in population, infrastructure, and specialist institutions",
+      "why": "Colonial and export-era railways, river lines, universities, and ports funneled interior trade into a single deltaic maritime gateway, locking in durable agglomeration advantages."
+    },
+    {
+      "q": "How do Köppen-Geiger climate zones shift as you travel east from Sittwe on the Rakhine coast, across Bagan in the Dry Zone, and up onto the Shan Plateau at Taunggyi?",
+      "a": "From tropical monsoon (Am) on the coast, to hot tropical savanna/semi-arid steppe (Aw/BSh) in the rain shadow, to temperate dry-winter highland (Cwa/Cwb) on the ~1,000–1,400 m plateau",
+      "why": "Orographic rain-shadow drying strips moisture behind the Rakhine Yoma before a ~1-km elevation gain cools Shan winter temperatures below the 18 °C tropical threshold via the environmental lapse rate."
+    },
+    {
+      "q": "What simultaneous chemical-and-physical paradox defines modern Anthropocene river fluxes to the global coastal ocean?",
+      "a": "Industrial Haber-Bosch fertilizers more than double reactive nitrogen runoff (causing coastal hypoxia) while >58,000 large dams trap ~25–30% of natural river sediment (starving sinking deltas)",
+      "why": "Humanity simultaneously floods estuaries with dissolved agricultural nitrates and phosphates while blocking the solid mineral silt needed to keep densely populated delta plains above rising seas."
+    }
+  ]
+}

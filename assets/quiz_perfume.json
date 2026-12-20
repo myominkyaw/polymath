@@ -1,0 +1,180 @@
+{
+  "topic": "perfume",
+  "cards": [
+    {
+      "q": "Why does an Eau de Toilette (EDT) often project farther across a room in the first 30 minutes than an Extrait de Parfum of the same scent?",
+      "a": "Higher ethanol percentage increases initial vapor pressure and evaporative lift, whereas higher oil concentration in an Extrait holds volatiles closer to the skin via intermolecular attraction.",
+      "why": "By Raoult's law and cosolvent kinetics, rapid ethanol evaporation carries volatile top notes outward while dense oil films depress vapor pressure to trade wide projection for long skin longevity."
+    },
+    {
+      "q": "Which minor spiro-isomer (~5% of the commercial mixture) was discovered in 2006 to generate almost all of Iso E Super's signature velvety cedar-ambergris odor?",
+      "a": "Arborone",
+      "why": "Georg Fráter's team at Givaudan showed the dominant octahydrotetramethylacetonaphthone isomer is weak, whereas trace (+)-Arborone binds receptors with ultra-high potency."
+    },
+    {
+      "q": "What botanical raw material provides sclareol, the sustainable diterpene feedstock oxidized industrially to synthesize Ambroxan?",
+      "a": "Clary sage (Salvia sclarea)",
+      "why": "Oxidative degradation of clary-sage sclareol yields (-)-ambrox, replicating the key marine-aged breakdown product of sperm whale ambrein without animal harvesting."
+    },
+    {
+      "q": "Which 1962 Firmenich jasmine molecule (methyl dihydrojasmonate) acts as perfumery's 'negative space' to add airy radiance across modern formulas?",
+      "a": "Hedione",
+      "why": "First showcased by Edmond Roudnitska in Dior Eau Sauvage (1966), Hedione's (+)-cis isomer imparts translucent floral lift and diffusivity even at 20–35% formula doses."
+    },
+    {
+      "q": "How is Odor Value defined in fragrance chemistry, and why does it explain trace beta-damascenone's dominance in rose oil?",
+      "a": "Odor Value equals equilibrium headspace concentration (vapor pressure) divided by the human odor detection threshold.",
+      "why": "Even below 1% mass in rose oil, beta-damascenone's parts-per-trillion detection threshold yields an enormous Odor Value that outweighs bulk alcohols."
+    },
+    {
+      "q": "What biological trigger causes Aquilaria trees in Myanmar and Southeast Asia to produce fragrant dark agarwood (oud) resin?",
+      "a": "Fungal or microbial infection following xylem wounding",
+      "why": "Healthy Aquilaria heartwood is pale and odorless until endophytic fungi trigger defensive phytoalexin deposition of oxygenated sesquiterpenes and 2-(2-phenylethyl)chromones."
+    },
+    {
+      "q": "Why do many traditional artisanal oud oils smell intensely 'barnyard' or fecal compared with unsoaked or CO2-extracted agarwood?",
+      "a": "Pre-distillation water soaking causes anaerobic bacterial fermentation that generates volatile fatty acids, p-cresol, and skatole.",
+      "why": "Unsoaked hydrodistillation or supercritical CO2 extraction of clean infected Aquilaria wood yields bitter-balsamic, woody, and medicinal notes largely free of stable-yard funk."
+    },
+    {
+      "q": "How do Neroli and Orange Blossom Absolute differ when both come from the exact same Citrus aurantium bitter-orange flower?",
+      "a": "Neroli is steam-distilled (crisp, green-citrus, airy), whereas Orange Blossom Absolute is solvent-extracted (honeyed, indolic, grape-warm).",
+      "why": "Boiling water during steam distillation washes away polar nitrogenous molecules like methyl anthranilate and indole that hexane/ethanol solvent extraction preserves."
+    },
+    {
+      "q": "How does Myanmar's Sabai (Jasminum sambac) differ chemically and olfactorily from French/Egyptian Jasminum grandiflorum?",
+      "a": "Jasminum sambac is richer in linalool, cis-3-hexenyl benzoate, and methyl anthranilate, smelling dewier, greener, and brighter with less animalic heaviness.",
+      "why": "Night-blooming Sabai emphasizes tea-fresh, orange-blossom-adjacent esters rather than the eugenol-warm, heavily indolic profile of dawn-picked Jasminum grandiflorum."
+    },
+    {
+      "q": "To which botanical family does Myanmar Thanaka (Hesperethusa crenulata / Limonia acidissima) belong, and what UV-absorbing class shapes its subtle scent?",
+      "a": "Rutaceae (the citrus family), characterized by coumarin derivatives such as marmesin alongside mild linalool and dry wood sesquiterpenes.",
+      "why": "Despite casual travel myths calling it Burmese sandalwood, Thanaka is a citrus relative whose bark coumarins absorb UV-A radiation and lend a dry, subtly lactonic woody aroma."
+    },
+    {
+      "q": "Which aroma molecule links fresh pandan leaves (Pandanus amaryllifolius) directly to steaming Myanmar paw san hmwe and Thai jasmine rice?",
+      "a": "2-Acetyl-1-pyrroline (2AP)",
+      "why": "Both pandan and fragrant BADH2-mutant rice synthesize 2-acetyl-1-pyrroline enzymatically, delivering a warm nutty-popcorn aroma detectable at ~0.02 ng/L in air."
+    },
+    {
+      "q": "What classical three-note scaffold defines the Chypre fragrance family codified by François Coty in 1917?",
+      "a": "Bergamot top, cistus labdanum heart, and oakmoss base (often reinforced with patchouli).",
+      "why": "Chypres derive their austere, low-sweetness tension from contrasting sparkling citrus peel against dark, resinous rockrose and bitter forest lichen."
+    },
+    {
+      "q": "Which 1882 fragrance inaugurated abstract modern perfumery by combining newly synthesized coumarin with lavender, geranium, and oakmoss?",
+      "a": "Houbigant Fougère Royale (by Paul Parquet)",
+      "why": "Because real ferns have no fragrance, Parquet used William Henry Perkin's synthetic coumarin (sweet mown-hay lactone) to invent an abstract structural genre."
+    },
+    {
+      "q": "Why do vanilla-heavy perfumes containing jasmine, neroli, or orange blossom gradually turn dark amber or purple-brown in the bottle without spoiling?",
+      "a": "Vanillin's aldehyde group condenses with primary amines like methyl anthranilate to form colored Schiff bases.",
+      "why": "Slow Schiff-base formation dramatically deepens liquid color while slightly smoothing sharp edges, without degrading the perfume's core wearability."
+    },
+    {
+      "q": "What class of molecules gave Chanel No. 5 (1921) its revolutionary cool, metallic, freshly ironed lift above rose and jasmine?",
+      "a": "Aliphatic C10, C11, and C12 fatty aldehydes (decanal, undecylenal, and 2-methylundecanal).",
+      "why": "Ernest Beaux dosed synthetic short-chain aliphatic aldehydes at roughly 1% to turn literal Victorian floral absolutes into an abstract, shimmering veil."
+    },
+    {
+      "q": "Why must cold-pressed bergamot oil be vacuum-rectified to FCF (furocoumarin-free) status under IFRA regulations?",
+      "a": "Raw bergamot contains bergapten (5-methoxypsoralen), which cross-links epidermal DNA under UV-A light and causes severe bullous phytophotodermatitis.",
+      "why": "IFRA restricts bergapten to at most 15 ppm in leave-on products exposed to sunlight to eliminate psoralen-induced phototoxic burns and hyperpigmentation."
+    },
+    {
+      "q": "Which two trace degradation aldehydes inside natural oakmoss triggered strict IFRA sensitization restrictions on classic chypres and fougères?",
+      "a": "Atranol and chloroatranol",
+      "why": "Identified as ultra-potent Type IV contact allergens, atranol and chloroatranol must now be stripped from rectified oakmoss or bypassed with synthetic methyl atrarate (Veramoss)."
+    },
+    {
+      "q": "How do the mirror-image enantiomers (R)-(-)-carvone and (S)-(+)-carvone challenge purely vibrational theories of smell?",
+      "a": "(R)-(-)-carvone smells of sweet spearmint while (S)-(+)-carvone smells of spicy caraway despite having identical achiral bond-vibration spectra.",
+      "why": "Distinct odors between enantiomers prove that chiral L-amino-acid pockets inside G-protein-coupled olfactory receptors enforce stereospecific 3D shape recognition."
+    },
+    {
+      "q": "Why do 30–50% of people exhibit selective anosmia ('nose-blindness') to specific synthetic musks like Galaxolide, and how do perfumers compensate?",
+      "a": "Large ~250–270 Da musks sit near volatility limits and rely on polymorphic receptors (such as OR5AN1), so perfumers blend multi-musk chords.",
+      "why": "Combining macrocyclic, polycyclic, and linear alicyclic musks ensures every wearer and bystander smells a cohesive base regardless of individual receptor genetics."
+    },
+    {
+      "q": "What actually happens physically when you rub your wrists vigorously together right after spraying perfume?",
+      "a": "It spreads a thinner, slightly warmer film that flashes off volatile top notes faster and mixes sebum early—it does NOT 'crush' covalent bonds.",
+      "why": "Skin friction supplies negligible thermal energy compared with 200–400 kJ/mol covalent bond enthalpies, merely accelerating initial evaporation kinetics."
+    },
+    {
+      "q": "Which physiological skin factor actually governs perfume longevity far more than the popular 'skin pH' myth?",
+      "a": "Stratum corneum lipid (sebum) content and epidermal hydration",
+      "why": "Lipophilic fragrance molecules partition into non-volatile sebum triglycerides or unscented occlusive moisturizer, slowing vapor escape from dry corneocytes."
+    },
+    {
+      "q": "What bicyclic alcohol produced by soil Streptomyces bacteria creates the earthy 'petrichor' scent when monsoon rain hits dry ground?",
+      "a": "Geosmin",
+      "why": "Humans detect geosmin at roughly 5 parts per trillion, making tiny traces potent enough to evoke wet monsoon earth alongside vetiver or patchouli."
+    },
+    {
+      "q": "Which molecule synthesized at Pfizer in 1966 (methylbenzodioxepinone) unlocked the 1990s marine-ozonic wave in Cool Water and L'Eau d'Issey?",
+      "a": "Calone (Calone 1951)",
+      "why": "Dosed well below 1%, Calone contributes crisp sea-spray, oyster-shell, and melon-rind freshness that stood in stark contrast to heavy 1980s spicy leathers."
+    },
+    {
+      "q": "Which ultra-potent pyrone molecule paired with ~30% patchouli founded the modern gourmand genre in Thierry Mugler Angel (1992)?",
+      "a": "Ethyl maltol",
+      "why": "Roughly five times stronger than natural maltol, ethyl maltol radiates spun-caramel and cotton-candy sweetness that patchouli's earthy bitterness keeps structured."
+    },
+    {
+      "q": "From which plant part is true Iris (Orris) oil extracted, and why is it among the most expensive naturals in perfumery?",
+      "a": "Rhizomes of Iris pallida aged 3–6 years after harvest",
+      "why": "Fresh iris roots are nearly odorless until years of slow oxidative degradation convert precursor triterpenoids into silvery, suede-powdery irones."
+    },
+    {
+      "q": "What heteroaromatic compound occurs both in coal tar/feces and at 1–3% in living jasmine and tuberose, flipping from putrid to lushly floral at low dilution?",
+      "a": "Indole",
+      "why": "Concentration-dependent mixture coding in the olfactory system transforms trace indole alongside benzyl acetate into realistic, three-dimensional white-floral depth."
+    },
+    {
+      "q": "Why does ultraviolet light turn improperly stored citrus and lavender perfumes harsh and allergenic over time?",
+      "a": "UV photons drive free-radical autoxidation of unsaturated terpenes like limonene and linalool into sensitizing hydroperoxides.",
+      "why": "Keeping bottles upright in dark, temperature-stable boxes blocks UV-driven terpene peroxidation and preserves volatile top notes for over a decade."
+    },
+    {
+      "q": "How does olfactory receptor wiring differ anatomically from vision, hearing, and touch on its way to limbic memory centers?",
+      "a": "Olfactory bulb projections reach the piriform cortex, amygdala, and entorhinal cortex directly without an obligatory first-pass thalamic relay.",
+      "why": "Direct two-synapse access to emotional and hippocampal memory circuits lets trace scents trigger vivid episodic recall before conscious verbal labeling finishes."
+    },
+    {
+      "q": "Why do wearers often stop smelling their own perfume within 20 minutes and mistakenly overspray before entering a clinic or ward?",
+      "a": "Beta-arrestin receptor desensitization in nasal neurons plus central piriform habituation mute constant self-stimuli while bystanders remain fully sensitive.",
+      "why": "Sensory adaptation evolved to filter steady background odors so novel environmental cues stand out, not because the fragrance vanished from your skin."
+    },
+    {
+      "q": "How does supercritical CO2 extraction outperform steam distillation for heat-sensitive spices like ginger and pink pepper?",
+      "a": "Above 31.1°C and 73.8 bar, CO2 acts as a cold, tunable non-polar solvent that extracts full-spectrum volatiles without 100°C thermal hydrolysis.",
+      "why": "Avoiding boiling water prevents ester breakdown and burnt still-notes while leaving zero residual organic solvent when pressure returns to ambient."
+    },
+    {
+      "q": "What non-destructive analytical method did Roman Kaiser pioneer in the 1970s to reconstruct 'mute flowers' like lily-of-the-valley and gardenia?",
+      "a": "Living-flower headspace trapping coupled to GC-MS",
+      "why": "Pulling air around an intact bloom through a porous polymer trap captures nanograms of emitted volatiles for mass-spectrometric identification without killing the flower."
+    },
+    {
+      "q": "Which spiro-cyclopropane synthetic sandalwood molecule from Givaudan delivers extreme creamy-woody radiance at sub-picogram-per-liter thresholds?",
+      "a": "Javanol",
+      "why": "Javanol mimics the olfactory geometry of endangered Santalum album cis-beta-santalol with vastly higher vapor efficiency and all-day fabric tenacity."
+    },
+    {
+      "q": "Why do crisp vetiver, citrus-petitgrain, tea, and dry woods outperform heavy gourmands in 35°C, 80%-humidity Yangon weather?",
+      "a": "High skin temperature exponentially boosts vapor pressure (Clausius-Clapeyron) while humid boundary air amplifies dense sweet molecules into cloying clouds.",
+      "why": "Low-sweetness sesquiterpenes and airy Hedione/terpene structures stay brisk and breathable when tropical heat doubles molecular diffusion rates."
+    },
+    {
+      "q": "What structural innovation defined Sophia Grojsman's 'Hug-Me' accord in Lancôme Trésor (1990) compared with classical French pyramids?",
+      "a": "A monolithic ~80% core of four macro-ingredients: Galaxolide, Iso E Super, methyl ionone, and Hedione.",
+      "why": "Rather than peeling apart through fleeting top-to-base stages, Grojsman's spherical macro-accord projects a soft, cohesive floral-musk embrace immediately and linearly."
+    },
+    {
+      "q": "Why does spraying a single-molecule wood base (like Iso E Super or vetiver) under a light citrus cologne work better than layering two complex 80-note perfumes?",
+      "a": "Complementary volatility curves extend longevity cleanly, whereas two complex heart accords compete and cancel contrast into olfactory mud.",
+      "why": "Pairing an uncluttered low-volatility base fixative with a high-volatility citrus top avoids middle-note muddiness while stretching perceived freshness."
+    }
+  ]
+}

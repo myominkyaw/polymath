@@ -1,0 +1,357 @@
+{
+  "tracks": [
+    {
+      "id": "push",
+      "name": "Push-up Progression",
+      "steps": [
+        {
+          "name": "Wall Push-up",
+          "target": "3x12-15",
+          "cue": "Stand arm's length from a wall, tuck elbows ~45° to your ribs, keep glutes squeezed so hips never sag, and press to full scapular protraction."
+        },
+        {
+          "name": "Incline Push-up",
+          "target": "3x8-12",
+          "cue": "Hands on a sturdy table, counter, or bed edge; lower chest directly to the edge while maintaining a rigid straight line from ears through ankles, lowering the surface height as you hit 3x12."
+        },
+        {
+          "name": "Standard Push-up",
+          "target": "3x8-12",
+          "cue": "Screw palms outward into the floor, keep forearms vertical at the bottom with chest grazing the ground, and finish every rep by rounding the upper back slightly into full protraction."
+        },
+        {
+          "name": "Diamond Push-up",
+          "target": "3x8-12",
+          "cue": "Place hands roughly narrow chest-width (thumbs and index fingers close without wrist pinch), track elbows straight back along your torso, and pause briefly just above the floor."
+        },
+        {
+          "name": "Ring Push-up",
+          "target": "3x8-12",
+          "cue": "Set rings a few centimeters off the floor, keep rings hugged close to your ribs to prevent shoulder flare, and turn thumbs slightly outward (RTO) at lockout."
+        },
+        {
+          "name": "Archer Push-up",
+          "target": "3x5-8/side",
+          "cue": "Set a wide hand stance; lower almost entirely over one bending working arm while keeping the opposite assisting arm locked completely straight out to the side."
+        },
+        {
+          "name": "Pseudo-Planche Push-up",
+          "target": "3x5-8",
+          "cue": "Turn fingers 45–90° outward to spare wrists, lean shoulders aggressively forward past your wrists until hands align near your lower ribs, and maintain that exact forward lean throughout concentric push."
+        },
+        {
+          "name": "Tuck Planche Push-up",
+          "target": "3x3-6",
+          "cue": "From parallettes or floor, protract and depress scapulae while floating tucked knees off the ground, lowering shoulders toward hands under control without losing hip height."
+        }
+      ]
+    },
+    {
+      "id": "pull",
+      "name": "Pull-up Progression",
+      "steps": [
+        {
+          "name": "Scapular Pulls",
+          "target": "3x8-12",
+          "cue": "Hang passively with elbows locked straight, then pull shoulder blades down and slightly together (away from your ears) without bending your elbows at all; hold 1s at top."
+        },
+        {
+          "name": "Arch Hangs",
+          "target": "3x15-30s",
+          "cue": "From a straight-arm hang, depress and retract scapulae strongly while arching your thoracic chest upward toward the bar, keeping elbows completely locked."
+        },
+        {
+          "name": "Pull-up Negatives",
+          "target": "3x5 (5s eccentric)",
+          "cue": "Step or jump smoothly to chin-over-bar, hold 1s, then lower evenly across a full 5 seconds—especially through the mid-range sticking point—until full dead hang."
+        },
+        {
+          "name": "Standard Pull-up",
+          "target": "3x5-8",
+          "cue": "Start every rep from a full straight-arm dead hang, initiate with scapular depression, drive elbows down toward your hips until chin clears the bar without craning your neck."
+        },
+        {
+          "name": "Chest-to-Bar Pull-up",
+          "target": "3x6-10",
+          "cue": "Pull explosively past chin level by driving elbows backward behind the torso until your upper sternum or clavicles touch the bar."
+        },
+        {
+          "name": "L-Sit Pull-up",
+          "target": "3x5-8",
+          "cue": "Lock straight legs out horizontally at 90° hip flexion before pulling; keeping legs in front shifts center of mass forward and eliminates kipping momentum while increasing lat torque."
+        },
+        {
+          "name": "Archer Pull-up",
+          "target": "3x4-6/side",
+          "cue": "Take a wide grip on bar or rings; pull your chin directly to one hand while extending the opposite arm straight out laterally along the bar for minimal assistance."
+        },
+        {
+          "name": "Weighted / One-Arm Eccentric Pull-up",
+          "target": "3x3-5",
+          "cue": "Add external load via backpack/dip belt cleanly to chest height, or pull up with two hands and lower for a controlled 5s eccentric on a single depressed shoulder."
+        }
+      ]
+    },
+    {
+      "id": "squat",
+      "name": "Squat Progression",
+      "steps": [
+        {
+          "name": "Assisted Squat",
+          "target": "3x10-15",
+          "cue": "Lightly hold a doorframe or ring strap solely for balance, keep full tripod foot contact (heel, big toe base, little toe base), and sit hips smoothly below knee height."
+        },
+        {
+          "name": "Bodyweight Squat",
+          "target": "3x12-15",
+          "cue": "Stance shoulder-width with toes slightly out; track knees cleanly over second and third toes to full hamstring-on-calf depth without rapid bottom bounce."
+        },
+        {
+          "name": "Split Squat",
+          "target": "3x8-12/side",
+          "cue": "Take a long staggered stance, keep 80% of weight on the front foot, allow the front knee to travel forward over the toes for full quad flexion until back knee kisses the floor."
+        },
+        {
+          "name": "Bulgarian Split Squat",
+          "target": "3x8-12/side",
+          "cue": "Rest back laces lightly on a knee-height chair or bed, lean torso slightly forward to keep hip-knee-ankle stacked, and sink deep into single-leg hip and knee flexion."
+        },
+        {
+          "name": "Beginner Shrimp Squat",
+          "target": "3x6-10/side",
+          "cue": "Flex rear knee to 90° behind you without grabbing the foot; reach both arms forward as counterweight and descend until rear knee and shin touch the floor gently together."
+        },
+        {
+          "name": "Intermediate Shrimp Squat",
+          "target": "3x6-8/side",
+          "cue": "Hold the rear ankle with one hand behind your glute; lower under strict eccentric control until only the rear kneecap lightly taps a folded mat before driving back up."
+        },
+        {
+          "name": "Box / Assisted Pistol Squat",
+          "target": "3x5-8/side",
+          "cue": "Extend non-working leg straight ahead; lower slowly onto a low stool or lightly graze a doorframe until you build active ankle dorsiflexion and bottom control."
+        },
+        {
+          "name": "Full Pistol Squat",
+          "target": "3x5-8/side",
+          "cue": "Keep working heel glued flat, reach torso and non-working heel forward to center mass over mid-foot, pause 1s at full depth, and stand without knee valgus collapse."
+        }
+      ]
+    },
+    {
+      "id": "hinge",
+      "name": "Hinge Progression",
+      "steps": [
+        {
+          "name": "Bodyweight Romanian Hinge",
+          "target": "3x12-15",
+          "cue": "Unlock knees 15° and freeze that angle; push hips straight backward as if closing a car door with your glutes while keeping spine neutral until hamstrings reach taut stretch."
+        },
+        {
+          "name": "Glute Bridge",
+          "target": "3x12-15",
+          "cue": "Lie supine with heels a foot from glutes; tilt pelvis posteriorly (flatten low back) first, then drive through heels to full hip extension without hyperextending lumbar spine."
+        },
+        {
+          "name": "Single-Leg Glute Bridge",
+          "target": "3x8-12/side",
+          "cue": "Hug non-working knee tight to your chest to physically lock out lumbar compensation, then drive working hip to full extension and hold 1s at the top."
+        },
+        {
+          "name": "Elevated Single-Leg Hip Thrust",
+          "target": "3x8-12/side",
+          "cue": "Brace upper back below scapulae against a couch or bed edge; keep chin tucked so ribs stay down while driving working hip through full range of motion."
+        },
+        {
+          "name": "Single-Leg Romanian Deadlift",
+          "target": "3x8-12/side",
+          "cue": "Hinge on one softly bent leg while extending rear leg straight back in one rigid line with your torso; keep both iliac crests square to the floor rather than opening the hip."
+        },
+        {
+          "name": "Eccentric Nordic Hamstring Curl",
+          "target": "3x4-6 (4s eccentric)",
+          "cue": "Anchor ankles securely under a heavy sofa or strap while kneeling on a pad; keep hips fully extended (no piking at the waist) and resist falling forward as slowly as possible before catching with hands."
+        },
+        {
+          "name": "Full Nordic Hamstring Curl",
+          "target": "3x5-8",
+          "cue": "Maintain straight knee-to-shoulder alignment as you lower close to the floor and contract hamstrings concentrically to pull your torso all the way back upright without hip flexion."
+        }
+      ]
+    },
+    {
+      "id": "row",
+      "name": "Row Progression",
+      "steps": [
+        {
+          "name": "Vertical Row",
+          "target": "3x10-15",
+          "cue": "Hold rings, strap, or doorframe standing near-upright with feet slightly forward; lean back with straight body and pull elbows past ribs while squeezing shoulder blades together."
+        },
+        {
+          "name": "Incline Inverted Row",
+          "target": "3x8-12",
+          "cue": "Set rings or bar around chest-to-waist height; keep glutes and quads tight so hips never sag, pulling handles directly to lower ribs with a 1s peak retraction hold."
+        },
+        {
+          "name": "Horizontal Inverted Row",
+          "target": "3x8-12",
+          "cue": "Elevate feet on a chair or lower rings until torso is horizontal at the bottom; protract fully at straight arms, then retract scapulae and row chest all the way to hand level."
+        },
+        {
+          "name": "Wide-Elbow Inverted Row",
+          "target": "3x8-12",
+          "cue": "Take a wider pronated grip and flare elbows out at ~60–75° to shift mechanical demand onto posterior deltoids, mid-trapezius, and rhomboids."
+        },
+        {
+          "name": "Archer Inverted Row",
+          "target": "3x5-8/side",
+          "cue": "From rings, row with one working arm pulled tight to ribs while pushing the other straight assisting arm out laterally at 90° without letting shoulders twist."
+        },
+        {
+          "name": "Tuck Front Lever Row",
+          "target": "3x5-8",
+          "cue": "Hang under bar or rings, depress lats to float back completely parallel to the floor with knees tucked over chest (feet off floor), and row hips/ribs toward hands."
+        },
+        {
+          "name": "Advanced Tuck Front Lever Row",
+          "target": "3x4-6",
+          "cue": "Open hip angle to 90° with flattened lumbar spine (no rounded upper back) while keeping torso horizontal throughout every concentric pull."
+        }
+      ]
+    },
+    {
+      "id": "dip",
+      "name": "Dip Progression",
+      "steps": [
+        {
+          "name": "Parallel Bar Support Hold",
+          "target": "3x30-60s",
+          "cue": "Lock elbows fully on bars or two sturdy chairs, push shoulders forcefully down away from ears (scapular depression), and hold a hollow torso without shrugging."
+        },
+        {
+          "name": "Ring Support Hold",
+          "target": "3x30-45s",
+          "cue": "Lock elbows straight on rings without letting straps rub your forearms, depress scapulae, and gradually work toward turning thumbs outward 45° (RTO)."
+        },
+        {
+          "name": "Eccentric Parallel Bar Dip",
+          "target": "3x5-8 (4s eccentric)",
+          "cue": "Start from depressed top support, lean torso slightly forward, and lower across 4 controlled seconds until upper arms reach parallel (90° elbow angle), then step down."
+        },
+        {
+          "name": "Parallel Bar Dip",
+          "target": "3x6-10",
+          "cue": "Keep forearms nearly vertical, descend smoothly until shoulders dip just below elbow height without collapsing into a passive shrug, and press cleanly to locked depressed support."
+        },
+        {
+          "name": "Ring Dip",
+          "target": "3x5-8",
+          "cue": "Keep rings tucked tight against ribs during descent and ascent; stabilize shoulder joint actively at the bottom before pressing straight up to locked elbows."
+        },
+        {
+          "name": "Rings Turned Out (RTO) Dip",
+          "target": "3x5-8",
+          "cue": "Perform full-range ring dips while rotating palms forward 45–90° (RTO) at the top lockout of every single repetition for 1–2s to challenge biceps tendon and pec torque."
+        },
+        {
+          "name": "Ring L-Sit Dip",
+          "target": "3x4-6",
+          "cue": "Hold legs extended horizontally in a strict L-sit throughout the entire dip set, increasing anterior shoulder lean and eliminating lower-body swing."
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "name": "Core & L-Sit Progression",
+      "steps": [
+        {
+          "name": "Dead Bug",
+          "target": "3x8-12/side",
+          "cue": "Crush lower back flat against the floor—zero daylight under lumbar spine—while slowly extending opposite arm and heel near the ground and exhaling fully."
+        },
+        {
+          "name": "Posterior-Tilt Plank",
+          "target": "3x30-45s",
+          "cue": "Forearms on floor; actively pull elbows toward toes while tucking tailbone under (posterior pelvic tilt) and protracting shoulder blades—high tension beats lazy 3-minute holds."
+        },
+        {
+          "name": "Tuck Hollow Body Hold",
+          "target": "3x20-30s",
+          "cue": "Lie supine, glue lumbar spine firmly into the mat, curl shoulder blades off the floor with arms by your sides, and extend knees slightly past hips only as far as low back stays flat."
+        },
+        {
+          "name": "Full Hollow Body Hold",
+          "target": "3x30-45s",
+          "cue": "Extend legs straight at ~30° and arms overhead beside ears in a shallow banana curve; the moment your lower back arches off the floor, regress leg lever immediately."
+        },
+        {
+          "name": "Foot-Supported L-Sit",
+          "target": "3x20-30s",
+          "cue": "Sit between hands on floor or parallettes, lock elbows, push shoulders forcefully down to lift hips high off the floor while keeping heels resting lightly ahead."
+        },
+        {
+          "name": "One-Leg L-Sit",
+          "target": "3x15-20s/side",
+          "cue": "From depressed straight-arm floor support, keep one heel lightly touching down while actively compressing quads and hip flexors to float the opposite straight leg parallel."
+        },
+        {
+          "name": "Tuck L-Sit",
+          "target": "3x15-30s",
+          "cue": "Push floor away with locked elbows and protracted/depressed shoulders, lifting both tucked knees tightly into chest so zero body parts touch the ground except palms."
+        },
+        {
+          "name": "Full Floor L-Sit",
+          "target": "3x15-30s",
+          "cue": "Extend both locked knees straight out parallel to the floor with toes pointed; keep hips pushed slightly forward between wrists rather than sagging backward."
+        }
+      ]
+    },
+    {
+      "id": "handstand",
+      "name": "Handstand Progression",
+      "steps": [
+        {
+          "name": "Wrist Prep & Planche Pike Lean",
+          "target": "3x30s",
+          "cue": "Spread fingers wide with index fingers parallel forward, grip the floor like eagle claws with fingertips, and pulse gentle weight forward over wrists until warm and pain-free."
+        },
+        {
+          "name": "Elevated Pike Hold",
+          "target": "3x30-45s",
+          "cue": "Place feet on a bed or chair and walk hands backward until torso stacks vertically inverted over wrists; push the floor away hard to elevate shoulders up into your ears."
+        },
+        {
+          "name": "Chest-to-Wall Handstand (45°)",
+          "target": "3x30-45s",
+          "cue": "Walk feet halfway up a wall facing it with hands ~30–40 cm out; practice controlled cartwheel bailouts to the side so you never fear coming down safely."
+        },
+        {
+          "name": "Chest-to-Wall Handstand (Full Stack)",
+          "target": "3x30-60s",
+          "cue": "Walk hands within 10–15 cm of the wall so only pointed toes graze it; tuck ribs down, squeeze glutes into posterior pelvic tilt, and elevate scapulae fully to erase banana-back arch."
+        },
+        {
+          "name": "Wall Toe-Pull Balance Drill",
+          "target": "5x10-15s",
+          "cue": "From chest-to-wall stack, press hard through gripping fingertips to lever your entire rigid body 2 cm off the wall into brief free float, catching back gently without bending hips."
+        },
+        {
+          "name": "Wall Heel-Pull Balance Drill",
+          "target": "5x10-15s",
+          "cue": "Kick gently into back-to-wall handstand 15 cm out; shift pressure into the base of your palms while opening shoulder angle slightly to pull heels off the wall into free balance."
+        },
+        {
+          "name": "Scissor Kick-up Entries",
+          "target": "5x5-10s",
+          "cue": "Place hands shoulder-width in open space with wall 30 cm ahead as safety net; lunge smoothly and float lead leg up so trailing leg meets it lightly at vertical without slamming."
+        },
+        {
+          "name": "Freestanding Handstand",
+          "target": "5x15-30s",
+          "cue": "Lock knee-hip-ribcage into one rigid monolith so balance happens purely at the wrists: press fingertips hard when falling toward back-over, ease finger pressure and press palm heel when falling down."
+        }
+      ]
+    }
+  ]
+}
