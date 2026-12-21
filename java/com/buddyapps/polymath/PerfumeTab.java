@@ -30,6 +30,7 @@ public final class PerfumeTab {
     private final Context ctx;
     private final Storage storage;
     private final ContentLoader content;
+    private final OnlineService online;
 
     private int subTab = 0; // 0 = My Shelf, 1 = Wear Log, 2 = Note Guide
     private String shelfFilter = "Owned"; // Owned, Sample, Wishlist, All
@@ -41,10 +42,11 @@ public final class PerfumeTab {
     private TextView tabGuideBtn;
     private LinearLayout contentContainer;
 
-    public PerfumeTab(Context ctx, Storage storage, ContentLoader content) {
+    public PerfumeTab(Context ctx, Storage storage, ContentLoader content, OnlineService online) {
         this.ctx = ctx;
         this.storage = storage;
         this.content = content;
+        this.online = online;
     }
 
     public View buildView() {
@@ -63,7 +65,12 @@ public final class PerfumeTab {
         TextView title = Theme.makeText(ctx, "Fragrance Journal · ရေမွှေး", 15, Theme.ROSE, true);
         title.setLayoutParams(new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
         hdr.addView(title);
-        TextView addBtn = Theme.makeSmallButton(ctx, "+ Add Bottle",
+        TextView onlineBtn = Theme.makeSmallButton(ctx, "+ Online",
+                Theme.alpha(Theme.TEAL, 45), Theme.TEAL, Theme.alpha(Theme.TEAL, 130));
+        onlineBtn.setOnClickListener(v -> showOnlineLookupDialog());
+        hdr.addView(onlineBtn);
+        hdr.addView(Theme.makeSpacer(ctx, 5));
+        TextView addBtn = Theme.makeSmallButton(ctx, "+ Add",
                 Theme.alpha(Theme.ROSE, 45), Theme.ROSE, Theme.alpha(Theme.ROSE, 130));
         addBtn.setOnClickListener(v -> showBottleDialog(null));
         hdr.addView(addBtn);
@@ -307,6 +314,88 @@ public final class PerfumeTab {
         return sb.toString();
     }
 
+    /** Fetch a perfume's details online, then hand them to the editable preview form. */
+    private void showOnlineLookupDialog() {
+        if (online == null) {
+            Toast.makeText(ctx, "Online service unavailable", Toast.LENGTH_SHORT).show();
+            return;
+        }
+        LinearLayout form = new LinearLayout(ctx);
+        form.setOrientation(LinearLayout.VERTICAL);
+        int p = Theme.dp(ctx, 16);
+        form.setPadding(p, Theme.dp(ctx, 10), p, Theme.dp(ctx, 4));
+
+        EditText nameEt = addFormField(form, "Perfume name (e.g. Bleu de Chanel)", "");
+        nameEt.setSingleLine(true);
+        form.addView(Theme.makeText(ctx,
+                "Looks up house, family, notes, perfumer and year from Wikipedia. "
+                        + "You can edit every field before saving.",
+                11, Theme.TEXT_MUTED, false));
+
+        ScrollView sv = new ScrollView(ctx);
+        sv.addView(form);
+
+        AlertDialog dlg = new AlertDialog.Builder(ctx)
+                .setTitle("Add Perfume · Online Lookup")
+                .setView(sv)
+                .setPositiveButton("Fetch info", null)
+                .setNegativeButton("Cancel", null)
+                .create();
+        dlg.show();
+
+        android.widget.Button fetchBtn = dlg.getButton(AlertDialog.BUTTON_POSITIVE);
+        fetchBtn.setOnClickListener(v -> {
+            final String q = nameEt.getText().toString().trim();
+            if (q.isEmpty()) {
+                Toast.makeText(ctx, "Enter a perfume name", Toast.LENGTH_SHORT).show();
+                return;
+            }
+            fetchBtn.setEnabled(false);
+            fetchBtn.setText("Fetching…");
+            online.lookupPerfume(q, info -> {
+                if (info.error != null && !info.error.isEmpty()) {
+                    Toast.makeText(ctx, info.error, Toast.LENGTH_LONG).show();
+                    fetchBtn.setEnabled(true);
+                    fetchBtn.setText("Fetch info");
+                    return;
+                }
+                dlg.dismiss();
+                try {
+                    JSONObject o = new JSONObject();
+                    o.put("name", info.name);
+                    o.put("house", info.house);
+                    o.put("family", info.family);
+                    o.put("conc", concFromInfo(info.concentration));
+                    o.put("notes", info.notes);
+                    o.put("rating", 4);
+                    o.put("status", "Wishlist");
+                    StringBuilder memo = new StringBuilder("Online lookup");
+                    if (!info.perfumer.isEmpty()) memo.append(" · Perfumer: ").append(info.perfumer);
+                    if (!info.year.isEmpty()) memo.append(" · Released ").append(info.year);
+                    if (!info.source.isEmpty()) memo.append(" · ").append(info.source);
+                    if (!info.sourceTitle.isEmpty()) memo.append(": ").append(info.sourceTitle);
+                    if (!info.description.isEmpty()) memo.append("\n").append(info.description);
+                    o.put("comment", memo.toString());
+                    o.put("sourceUrl", info.sourceUrl);
+                    o.put("online", true);
+                    showBottleDialog(o);
+                } catch (Exception e) {
+                    Toast.makeText(ctx, "Could not prepare preview", Toast.LENGTH_SHORT).show();
+                }
+            });
+        });
+    }
+
+    private String concFromInfo(String c) {
+        String s = c == null ? "" : c.toUpperCase(Locale.US);
+        if (s.contains("EAU DE PARFUM") || s.contains("EDP")) return "EDP";
+        if (s.contains("EXTRAIT")) return "Extrait";
+        if (s.contains("EAU DE TOILETTE") || s.contains("EDT")) return "EDT";
+        if (s.contains("PARFUM")) return "Parfum";
+        if (s.contains("EAU DE COLOGNE") || s.contains("EDC")) return "EDC";
+        return "EDP";
+    }
+
     private void showBottleDialog(JSONObject existing) {
         LinearLayout form = new LinearLayout(ctx);
         form.setOrientation(LinearLayout.VERTICAL);
@@ -343,8 +432,10 @@ public final class PerfumeTab {
         ScrollView sv = new ScrollView(ctx);
         sv.addView(form);
 
+        boolean fromOnline = existing != null && existing.optBoolean("online", false);
         new AlertDialog.Builder(ctx)
-                .setTitle(existing == null ? "Add Perfume" : "Edit Perfume")
+                .setTitle(existing == null ? "Add Perfume"
+                        : (fromOnline ? "Review online info" : "Edit Perfume"))
                 .setView(sv)
                 .setPositiveButton("Save", (d, w) -> {
                     String nm = nameEt.getText().toString().trim();
@@ -368,6 +459,7 @@ public final class PerfumeTab {
                         }
                         o.put("rating", Math.max(1, Math.min(5, r)));
                         o.put("comment", commentEt.getText().toString().trim());
+                        o.remove("online");
                         storage.saveBottle(o);
                         subTab = 0;
                         renderSegments();

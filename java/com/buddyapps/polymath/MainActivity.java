@@ -191,7 +191,7 @@ public class MainActivity extends Activity {
         });
         quizTab = new QuizTab(this, storage, content, online);
         workoutTab = new WorkoutTab(this, storage, content);
-        perfumeTab = new PerfumeTab(this, storage, content);
+        perfumeTab = new PerfumeTab(this, storage, content, online);
         rulesTab = new RulesTab(this, online);
 
         LinearLayout root = new LinearLayout(this);
