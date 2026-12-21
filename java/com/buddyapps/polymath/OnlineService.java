@@ -374,7 +374,7 @@ public final class OnlineService {
             + "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
 
     /** Search Fragrantica, pick the best matching fragrance page, parse its details. */
-    private PerfumeInfo fetchFragranticaPerfume(String q) {
+    private PerfumeInfo fetchFragranticaPerfume(String q) throws Exception {
         String searchUrl = "https://www.fragrantica.com/search/?q="
                 + java.net.URLEncoder.encode(q, "UTF-8");
         String searchHtml = httpGet(searchUrl, BROWSER_UA, "text/html");
@@ -479,7 +479,7 @@ public final class OnlineService {
     }
 
     /** Wikipedia fallback: same infobox parsing as before. */
-    private PerfumeInfo fetchWikipediaPerfume(String q) {
+    private PerfumeInfo fetchWikipediaPerfume(String q) throws Exception {
         PerfumeInfo out = new PerfumeInfo();
         String sUrl = "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch="
                 + java.net.URLEncoder.encode(q, "UTF-8") + "&srlimit=5&format=json";
