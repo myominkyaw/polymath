@@ -440,6 +440,20 @@ public final class ExploreTab {
                 card.addView(ref);
             }
 
+            // Translate toggle (EN -> MY)
+            TextView translatedTv = Theme.makeText(ctx, "", 13, Theme.GOLD, false);
+            translatedTv.setLineSpacing(0f, 1.3f);
+            translatedTv.setVisibility(View.GONE);
+            LinearLayout.LayoutParams trlp = new LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            trlp.topMargin = Theme.dp(ctx, 8);
+            translatedTv.setLayoutParams(trlp);
+            card.addView(translatedTv);
+
+            final String cardBody = c.body;
+            final boolean[] translatedState = {false};
+            final boolean[] loadingState = {false};
+
             LinearLayout actions = Theme.makeRow(ctx);
             LinearLayout.LayoutParams alp = new LinearLayout.LayoutParams(
                     ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
@@ -481,6 +495,42 @@ public final class ExploreTab {
                 Toast.makeText(ctx, "Parked in Reading Queue", Toast.LENGTH_SHORT).show();
             });
             actions.addView(parkBtn);
+            actions.addView(Theme.makeSpacer(ctx, 6));
+
+            TextView trBtn = Theme.makeSmallButton(ctx, "MY",
+                    Theme.SURFACE_ALT, Theme.GOLD, Theme.alpha(Theme.GOLD, 120));
+            trBtn.setOnClickListener(v -> {
+                if (translatedState[0]) {
+                    translatedTv.setVisibility(View.GONE);
+                    trBtn.setText("MY");
+                    translatedState[0] = false;
+                    return;
+                }
+                // if already loaded once, just show
+                CharSequence existing = translatedTv.getText();
+                if (existing != null && existing.length() > 0) {
+                    translatedTv.setVisibility(View.VISIBLE);
+                    trBtn.setText("EN");
+                    translatedState[0] = true;
+                    return;
+                }
+                if (loadingState[0]) return;
+                loadingState[0] = true;
+                trBtn.setText("...");
+                online.translateEnToMy(cardBody, (translated, err) -> {
+                    loadingState[0] = false;
+                    if (translated != null && !translated.isEmpty()) {
+                        translatedTv.setText(translated);
+                        translatedTv.setVisibility(View.VISIBLE);
+                        trBtn.setText("EN");
+                        translatedState[0] = true;
+                    } else {
+                        trBtn.setText("MY");
+                        Toast.makeText(ctx, err == null ? "Translation failed" : err, Toast.LENGTH_SHORT).show();
+                    }
+                });
+            });
+            actions.addView(trBtn);
 
             card.addView(actions);
             cardsContainer.addView(card);

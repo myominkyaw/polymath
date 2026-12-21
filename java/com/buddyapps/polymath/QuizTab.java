@@ -25,6 +25,7 @@ public final class QuizTab {
     private final Context ctx;
     private final Storage storage;
     private final ContentLoader content;
+    private final OnlineService online;
 
     private String mode = "due"; // due, mix, custom, or topic id
     private ContentLoader.QuizCard currentCard = null;
@@ -35,10 +36,11 @@ public final class QuizTab {
     private LinearLayout cardContainer;
     private LinearLayout masteryContainer;
 
-    public QuizTab(Context ctx, Storage storage, ContentLoader content) {
+    public QuizTab(Context ctx, Storage storage, ContentLoader content, OnlineService online) {
         this.ctx = ctx;
         this.storage = storage;
         this.content = content;
+        this.online = online;
     }
 
     public View buildView() {
@@ -259,6 +261,50 @@ public final class QuizTab {
                 why.setLineSpacing(0f, 1.25f);
                 ansBox.addView(why);
             }
+            // Translate answer/why
+            TextView ansTr = Theme.makeText(ctx, "", 13, Theme.GOLD, false);
+            ansTr.setLineSpacing(0f, 1.25f);
+            ansTr.setVisibility(View.GONE);
+            LinearLayout.LayoutParams atrlp = new LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            atrlp.topMargin = Theme.dp(ctx, 4);
+            ansTr.setLayoutParams(atrlp);
+            ansBox.addView(ansTr);
+
+            TextView trBtn = Theme.makeSmallButton(ctx, "Translate → MY", Theme.SURFACE_ALT, Theme.GOLD, Theme.alpha(Theme.GOLD, 120));
+            LinearLayout.LayoutParams trblp = new LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            trblp.topMargin = Theme.dp(ctx, 8);
+            trBtn.setLayoutParams(trblp);
+            final String toTranslate = "Q: " + currentCard.q + "\nA: " + currentCard.a
+                    + (currentCard.why.isEmpty() ? "" : "\nWhy: " + currentCard.why);
+            trBtn.setOnClickListener(v -> {
+                if (ansTr.getVisibility() == View.VISIBLE) {
+                    ansTr.setVisibility(View.GONE);
+                    trBtn.setText("Translate → MY");
+                    return;
+                }
+                if (ansTr.getText().length() > 0) {
+                    ansTr.setVisibility(View.VISIBLE);
+                    trBtn.setText("Hide MY");
+                    return;
+                }
+                trBtn.setText("...");
+                trBtn.setEnabled(false);
+                online.translateEnToMy(toTranslate, (translated, err) -> {
+                    trBtn.setEnabled(true);
+                    if (translated != null && !translated.isEmpty()) {
+                        ansTr.setText(translated);
+                        ansTr.setVisibility(View.VISIBLE);
+                        trBtn.setText("Hide MY");
+                    } else {
+                        trBtn.setText("Translate → MY");
+                        android.widget.Toast.makeText(ctx, err == null ? "Translation failed" : err, android.widget.Toast.LENGTH_SHORT).show();
+                    }
+                });
+            });
+            ansBox.addView(trBtn);
+
             card.addView(ansBox);
 
             TextView rateHint = Theme.makeText(ctx, "How well did you recall it?", 11, Theme.TEXT_MUTED, false);

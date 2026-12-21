@@ -53,6 +53,10 @@ public final class OnlineService {
         void onResult(RabbitHole hole, String error);
     }
 
+    public interface TranslateCallback {
+        void onResult(String translated, String error);
+    }
+
     private final Storage storage;
     private final ExecutorService executor = Executors.newCachedThreadPool();
     private final Handler main = new Handler(Looper.getMainLooper());
@@ -243,6 +247,59 @@ public final class OnlineService {
                 main.post(() -> cb.onResult(hole, null));
             } catch (Exception e) {
                 main.post(() -> cb.onResult(null, "Could not fetch Wikipedia summary."));
+            }
+        });
+    }
+
+    public void translateEnToMy(String text, TranslateCallback cb) {
+        if (text == null || text.trim().isEmpty()) {
+            cb.onResult("", "Nothing to translate.");
+            return;
+        }
+        final String q = text.trim();
+        executor.execute(() -> {
+            try {
+                String url = "https://api.mymemory.translated.net/get?q="
+                        + java.net.URLEncoder.encode(q, "UTF-8")
+                        + "&langpair=en|my";
+                String resp = httpGet(url);
+                if (resp == null) {
+                    main.post(() -> cb.onResult(null, "Offline or translator unreachable."));
+                    return;
+                }
+                JSONObject j = new JSONObject(resp);
+                JSONObject rd = j.optJSONObject("responseData");
+                String translated = rd != null ? rd.optString("translatedText", "").trim() : "";
+                // MyMemory sometimes returns the same text or error markers on failure
+                if (translated.isEmpty() || translated.equalsIgnoreCase(q)
+                        || translated.toUpperCase(Locale.US).contains("MYMEMORY WARNING")
+                        || translated.toUpperCase(Locale.US).contains("QUERY LENGTH LIMIT")) {
+                    // fallback: try to pick best match
+                    JSONArray matches = j.optJSONArray("matches");
+                    String best = "";
+                    double bestScore = -1;
+                    if (matches != null) {
+                        for (int i = 0; i < matches.length(); i++) {
+                            JSONObject m = matches.optJSONObject(i);
+                            if (m == null) continue;
+                            String seg = m.optString("translation", "").trim();
+                            double score = m.optDouble("match", 0);
+                            if (!seg.isEmpty() && !seg.equalsIgnoreCase(q) && score > bestScore) {
+                                best = seg;
+                                bestScore = score;
+                            }
+                        }
+                    }
+                    if (!best.isEmpty()) translated = best;
+                }
+                if (translated.isEmpty() || translated.equalsIgnoreCase(q)) {
+                    main.post(() -> cb.onResult(null, "No translation returned."));
+                } else {
+                    final String out = translated;
+                    main.post(() -> cb.onResult(out, null));
+                }
+            } catch (Exception e) {
+                main.post(() -> cb.onResult(null, "Could not translate."));
             }
         });
     }

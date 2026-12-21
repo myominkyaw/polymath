@@ -56,6 +56,10 @@ public final class Theme {
             new TopicInfo("mind", "Mind & Sci", "စိတ်နှင့်သိပ္ပံ", EMERALD),
             new TopicInfo("perfume", "Perfume", "ရေမွှေး", ROSE),
             new TopicInfo("fitness", "Fitness", "ကိုယ်ကာယ", CORAL),
+            new TopicInfo("math", "Math & Logic", "သင်္ချာနှင့်ယုတ္တိ", 0xFF5BC0EB),
+            new TopicInfo("economics", "Economics", "စီးပွားရေး", 0xFF7DD87D),
+            new TopicInfo("philosophy", "Philosophy", "ဒဿနိကဗေဒ", 0xFFC9A0DC),
+            new TopicInfo("systems", "Systems & Tech", "စနစ်နှင့်နည်းပညာ", 0xFF4DD0E1),
     };
 
     private static final Map<String, TopicInfo> TOPIC_MAP = new LinkedHashMap<>();

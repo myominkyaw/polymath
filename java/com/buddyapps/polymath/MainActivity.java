@@ -139,6 +139,7 @@ public class MainActivity extends Activity {
     private QuizTab quizTab;
     private WorkoutTab workoutTab;
     private PerfumeTab perfumeTab;
+    private RulesTab rulesTab;
 
     private int activeTab = 0;
     private FrameLayout contentHost;
@@ -147,8 +148,8 @@ public class MainActivity extends Activity {
     private TextView[] navItems;
     private TextView headerSubtitle;
 
-    private static final String[] NAV_LABELS = {"Explore", "Brain", "Quiz", "Fit", "Scents"};
-    private static final String[] NAV_ICONS = {"✦", "◎", "❖", "▲", "◈"};
+    private static final String[] NAV_LABELS = {"Explore", "Brain", "Quiz", "Fit", "Scents", "80/20"};
+    private static final String[] NAV_ICONS = {"✦", "◎", "❖", "▲", "◈", "◉"};
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -188,9 +189,10 @@ public class MainActivity extends Activity {
                 return focusController;
             }
         });
-        quizTab = new QuizTab(this, storage, content);
+        quizTab = new QuizTab(this, storage, content, online);
         workoutTab = new WorkoutTab(this, storage, content);
         perfumeTab = new PerfumeTab(this, storage, content);
+        rulesTab = new RulesTab(this, online);
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
@@ -313,6 +315,8 @@ public class MainActivity extends Activity {
                 return content.workoutTracks.size() + " bodyweight progressions";
             case 4:
                 return content.perfumeNotes.size() + " aroma notes & shelf log";
+            case 5:
+                return "80/20 rules across fields · translate EN→MY";
             default:
                 return "";
         }
@@ -330,6 +334,8 @@ public class MainActivity extends Activity {
                 return Theme.CORAL;
             case 4:
                 return Theme.ROSE;
+            case 5:
+                return Theme.GOLD;
             default:
                 return Theme.TEAL;
         }
@@ -354,8 +360,11 @@ public class MainActivity extends Activity {
                 v = workoutTab.buildView();
                 break;
             case 4:
-            default:
                 v = perfumeTab.buildView();
+                break;
+            case 5:
+            default:
+                v = rulesTab.buildView();
                 break;
         }
         contentHost.addView(v, new FrameLayout.LayoutParams(

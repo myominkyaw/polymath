@@ -1,0 +1,186 @@
+{
+  "title": "80/20 Rules for Polymaths",
+  "note": "The vital few ideas that give most of the leverage in each field. Use as a compass, not a cage.",
+  "sections": [
+    {
+      "id": "astronomy",
+      "name": "Astronomy",
+      "my": "နက္ခတ္တဗေဒ",
+      "rules": [
+        "Learn the scale ladder: Moon (1 light-second) → Sun (8 light-min) → nearest star (4 light-years) → galaxy (100k ly) → observable universe (93B ly). Most facts click once scale is right.",
+        "Gravity and light explain most observations: orbits, tides, redshift, spectra, black holes, and why telescopes work.",
+        "Know the life cycle of stars (nebula → main sequence → giant → remnant). It explains elements, planets, and supernovae.",
+        "Spectra are the master tool: a star/planet's light reveals composition, temperature, motion, and distance.",
+        "Seasons come from axial tilt, not distance from the Sun; phases come from viewing angle, not Earth's shadow (except eclipses)."
+      ]
+    },
+    {
+      "id": "geography",
+      "name": "Geography",
+      "my": "ပထဝီဝင်",
+      "rules": [
+        "Plate tectonics explains mountains, earthquakes, volcanoes, and why continents fit together.",
+        "Climate is driven by latitude, altitude, ocean currents, and prevailing winds; memorize these four and most maps make sense.",
+        "Water shapes civilization: rivers, deltas, monsoons, and ports predict where people live and trade.",
+        "The demographic transition (death rate falls before birth rate) explains population booms and aging societies.",
+        "Read maps by layers: physical first (relief/water), then climate, then population/resources, then borders."
+      ]
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "my": "သမိုင်း",
+      "rules": [
+        "Follow incentives and constraints (food, geography, technology, disease, trade) before ideology; they explain most big shifts.",
+        "A few revolutions reshape everything: agricultural, writing, axial religions/philosophies, scientific, industrial, digital.",
+        "Empires rise on logistics and legitimacy, fall on overreach, debt, and institutional decay.",
+        "Compare primary causes vs triggers: wars and collapses usually have long causes and short sparks.",
+        "Ask who wrote the record and for whom; history is evidence filtered through power and memory."
+      ]
+    },
+    {
+      "id": "buddhism",
+      "name": "Buddhism (Broad & Analytical)",
+      "my": "ဗုဒ္ဓဘာသာ",
+      "rules": [
+        "The Four Noble Truths are a diagnostic frame: suffering, cause (craving/clinging), cessation, path. Use it as method, not slogan.",
+        "The Eightfold Path is the 80/20 training system: ethics, concentration, wisdom reinforce each other.",
+        "Three marks (impermanence, unsatisfactoriness, not-self) are observation tools; test them in direct experience.",
+        "Dependent origination is the core analytic: things arise conditionally, so no fixed essence and no need for a permanent self.",
+        "Read suttas for practice instructions and early definitions; read later schools (e.g., Madhyamaka/Yogacara) as philosophical refinements, not replacements for verification."
+      ]
+    },
+    {
+      "id": "mind",
+      "name": "Mind & Cognitive Science",
+      "my": "စိတ်နှင့်သိပ္ပံ",
+      "rules": [
+        "Attention is the bottleneck; design environment and cues because willpower is unreliable.",
+        "Memory is reconstructive: spaced repetition, retrieval practice, and sleep beat rereading.",
+        "Cognitive biases are defaults, not defects; use checklists, base rates, and outside views to counter them.",
+        "Emotion and reason are coupled: regulate state (sleep, food, movement, breath) to think better.",
+        "Habits form by cue → routine → reward; change the cue or friction, not just the intention."
+      ]
+    },
+    {
+      "id": "perfume",
+      "name": "Perfume & Scent",
+      "my": "ရေမွှေး",
+      "rules": [
+        "Learn structure first: top (minutes), heart (hours), base (many hours). Most 'this vanished' complaints are top-note expectations.",
+        "Know 6-8 families (citrus, floral, woody, amber/oriental, chypre, fougere, gourmand, aromatic) and you can navigate 80% of perfumes.",
+        "Skin chemistry, concentration (EDT/EDP/parfum), and weather change performance more than brand hype.",
+        "Train your nose by comparing two notes at a time (e.g., bergamot vs lemon, rose vs jasmine) and writing quick impressions.",
+        "Store cool, dark, dry; buy samples/decants first. A small loved collection beats blind full-bottle buying."
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness & Bodyweight",
+      "my": "ကိုယ်ကာယ",
+      "rules": [
+        "Progressive overload + consistency beat fancy programs: add reps, sets, range, or harder variations over time.",
+        "Master basics: squat/hinge, push, pull, carry/core, and regular walking. Most health comes from these.",
+        "Recovery is training: sleep, protein, hydration, and rest days determine adaptation.",
+        "Form before volume: clean reps prevent injury and build the right muscles.",
+        "Track the minimum (sessions/week, key reps, bodyweight trend). What you measure gently improves."
+      ]
+    },
+    {
+      "id": "math",
+      "name": "Math & Logic",
+      "my": "သင်္ချာနှင့်ယုတ္တိ",
+      "rules": [
+        "Think in functions and relationships: input → output, rate of change, and constraints solve most problems.",
+        "Probability and expected value are daily-life superpowers for decisions under uncertainty.",
+        "Linear thinking (proportions) fails for exponentials, compounding, and feedback loops; learn to spot them.",
+        "Dimensional analysis and rough estimation catch most errors before precise calculation.",
+        "Proof/logic basics (definitions, counterexamples, necessary vs sufficient) sharpen thinking in every field."
+      ]
+    },
+    {
+      "id": "economics",
+      "name": "Economics & Decision-Making",
+      "my": "စီးပွားရေး",
+      "rules": [
+        "Incentives matter: people respond to costs, benefits, and rules, often predictably.",
+        "Opportunity cost is the real price; every yes is a no to something else.",
+        "Margins and compounding: small repeated advantages (or debts) dominate long-term outcomes.",
+        "Supply/demand and price signals coordinate information; watch what prices/rates are telling you.",
+        "Distinguish stock vs flow, nominal vs real, and correlation vs causation before judging any claim."
+      ]
+    },
+    {
+      "id": "philosophy",
+      "name": "Philosophy",
+      "my": "ဒဿနိကဗေဒ",
+      "rules": [
+        "Define terms first; most disagreements are hidden definition conflicts.",
+        "Separate is/ought: descriptive facts don't automatically yield moral conclusions (Hume's gap).",
+        "Use thought experiments and counterexamples to test principles, not just intuitions.",
+        "Know three lenses: epistemology (how we know), metaphysics (what exists), ethics (what to do).",
+        "Steelman before critique: argue the strongest version of a view to learn, not just to win."
+      ]
+    },
+    {
+      "id": "systems",
+      "name": "Systems & Technology",
+      "my": "စနစ်နှင့်နည်းပညာ",
+      "rules": [
+        "Think in systems: stocks, flows, feedback loops, delays. Most surprises come from delays and feedback.",
+        "80% of tech leverage comes from fundamentals: files, HTTP, data structures, and simple automation.",
+        "Prefer simple, composable tools; complexity compounds maintenance cost.",
+        "Security/privacy baseline: updates, strong unique passwords, 2FA, least privilege, backups.",
+        "For AI/tools: verify outputs, know failure modes, and keep a human-in-the-loop for high-stakes decisions."
+      ]
+    },
+    {
+      "id": "language",
+      "name": "Language Learning",
+      "my": "ဘာသာစကား",
+      "rules": [
+        "High-frequency words give fast comprehension: the top 1000-2000 words cover most daily text/speech.",
+        "Daily input + spaced repetition beats occasional marathons; consistency is the engine.",
+        "Speak/write early with mistakes; output reveals gaps that passive study hides.",
+        "Learn chunks and pronunciation, not isolated word lists; context makes memory stick.",
+        "Use comprehensible input you enjoy (stories, videos, podcasts) so the habit survives."
+      ]
+    },
+    {
+      "id": "medicine",
+      "name": "Medicine & Clinical Thinking",
+      "my": "ဆေးပညာ",
+      "rules": [
+        "Start with common and dangerous: rule out red flags, then think horses before zebras.",
+        "Mechanism + anatomy explain most presentations; understand pathophysiology, not just lists.",
+        "Bayes in practice: pre-test probability shapes how much a test result means.",
+        "Treatment priorities: airway/breathing/circulation, then treat cause, then symptom/supportive care.",
+        "Communicate clearly and check understanding; good explanations improve adherence and outcomes."
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Writing & Communication",
+      "my": "ရေးသားဆက်သွယ်ရေး",
+      "rules": [
+        "Clarity first: one idea per sentence, simple words, concrete examples.",
+        "Structure carries meaning: lead with the point (BLUF), then support, then detail.",
+        "Know your audience and the action you want them to take.",
+        "Edit in passes: structure → clarity → brevity → tone; don't polish a bad structure.",
+        "Stories and analogies make abstractions memorable, but never replace evidence."
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Meta-Learning (Polymath Edge)",
+      "my": "သင်ယူနည်း",
+      "rules": [
+        "Transfer comes from fundamentals and patterns; learn the core 20% that appears across domains.",
+        "Use Feynman technique: explain simply, find gaps, revisit source, repeat.",
+        "Alternate focus and diffuse modes: deep work, then walks/sleep for insight.",
+        "Build a capture system (notes/Anki) so ideas compound instead of vanishing.",
+        "Ask better questions than you seek answers; good questions direct attention and reveal structure."
+      ]
+    }
+  ]
+}
